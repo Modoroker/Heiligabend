@@ -59,7 +59,7 @@
     "id": 9,
     "date": "2027-01-01",
     "category": "Alltag & Geborgenheit",
-    "text": "Du bist mein Ruhepol in turbulenten Zeiten und mein sicherer Hafen, egal wie stürmisch die Welt da draußen wird.",
+    "text": "Du bist mein Ruhepol in turbulenten Zeiten und mein sicherer Hafen, egal, wie stürmisch die Welt da draußen wird.",
     "styleVariant": "sparkle"
   },
   {
@@ -164,14 +164,14 @@
     "id": 24,
     "date": "2027-01-16",
     "category": "Dankbarkeit & Glück",
-    "text": "Egal wo auf der Welt wir uns befinden – wenn du bei mir bist, bin ich zu Hause.",
+    "text": "Egal, wo auf der Welt wir uns befinden – wenn du bei mir bist, bin ich zu Hause.",
     "styleVariant": "romantic"
   },
   {
     "id": 25,
     "date": "2027-01-17",
     "category": "Erinnerungen & Momente",
-    "text": "Ich liebe deine liebevollen Ideen und all die wunderschönen Momente, die wir zusammen erleben.",
+    "text": "Ich liebe es, wie viele schöne Ideen du immer hast und wie besonders jeder Moment mit dir wird.",
     "styleVariant": "romantic"
   },
   {
@@ -199,7 +199,7 @@
     "id": 29,
     "date": "2027-01-21",
     "category": "Zukunft & Träume",
-    "text": "Mein Hase, egal wie voll der Kopf nach einem langen Tag ist – sobald ich dich sehe, ist plötzlich wieder alles leicht.",
+    "text": "Mein Hase, egal, wie voll der Kopf nach einem langen Tag ist – sobald ich dich sehe, ist plötzlich wieder alles leicht.",
     "styleVariant": "romantic"
   },
   {
@@ -479,7 +479,7 @@
     "id": 69,
     "date": "2027-03-02",
     "category": "Alltag & Geborgenheit",
-    "text": "Dein Duft ist für mich wie ein Gefühl von Zuhause, egal wo ich gerade bin.",
+    "text": "Dein Duft ist für mich wie ein Gefühl von Zuhause, egal, wo ich gerade bin.",
     "styleVariant": "romantic"
   },
   {
@@ -738,7 +738,7 @@
     "id": 106,
     "date": "2027-04-08",
     "category": "Humor & Lachen",
-    "text": "Durch dich habe ich verstanden, was bedingungslose Liebe wirklich bedeutet.",
+    "text": "Mit dir an meiner Seite weiß ich, dass echte Liebe nicht laut sein muss – sie steckt in jedem stillen Moment zwischen uns.",
     "styleVariant": "romantic"
   },
   {
@@ -822,7 +822,7 @@
     "id": 118,
     "date": "2027-04-20",
     "category": "Humor & Lachen",
-    "text": "Egal welche Stürme das Leben bringt: Hand in Hand mit dir habe ich vor nichts Angst.",
+    "text": "Egal, welche Stürme das Leben bringt: Hand in Hand mit dir habe ich vor nichts Angst.",
     "styleVariant": "romantic"
   },
   {
@@ -1249,7 +1249,7 @@
     "id": 179,
     "date": "2027-06-20",
     "category": "Dankbarkeit & Glück",
-    "text": "Mit kleinen, unverhofften Aufmerksamkeiten zauberst du mir das schönste Lächeln ins Gesicht.",
+    "text": "Mit kleinen, unverhofften Aufmerksamkeiten machst du mir mitten am Tag die größte Freude.",
     "styleVariant": "romantic"
   },
   {
@@ -1347,7 +1347,7 @@
     "id": 193,
     "date": "2027-07-04",
     "category": "Liebe & Wertschätzung",
-    "text": "Mit dir gucke ich mir selbst denselben Film dreimal an, einfach nur um deine Reaktionen zu sehen.",
+    "text": "Mit dir gucke ich mir selbst denselben Film dreimal an, einfach nur, um deine Reaktionen zu sehen.",
     "styleVariant": "romantic"
   },
   {
@@ -1361,7 +1361,7 @@
     "id": 195,
     "date": "2027-07-06",
     "category": "Alltag & Geborgenheit",
-    "text": "Wir verstehen uns oft schon mit einem einzigen Blick, ganz ohne viele Worte.",
+    "text": "Ich liebe es, wie wir selbst nach all den Jahren noch stundenlang reden können, ohne dass uns der Stoff ausgeht.",
     "styleVariant": "romantic"
   },
   {
@@ -1375,7 +1375,7 @@
     "id": 197,
     "date": "2027-07-08",
     "category": "Humor & Lachen",
-    "text": "Immer genau dann, wenn mir nicht nach Lachen zumute ist, bringst du mich mit deinem Schalk zum Schmunzeln.",
+    "text": "Immer genau dann, wenn mir nicht nach Lachen zumute ist, bringst du mich mit deinem verschmitzten Humor zum Schmunzeln.",
     "styleVariant": "romantic"
   },
   {
@@ -1438,7 +1438,7 @@
     "id": 206,
     "date": "2027-07-17",
     "category": "Erinnerungen & Momente",
-    "text": "Selbst wenn draußen alles drunter und drüber geht, reicht ein kurzer Abend mit dir, um die Welt wieder geradezurücken.",
+    "text": "Nach einem richtig chaotischen Tag reicht ein ruhiger Abend mit dir, um die Welt wieder geradezurücken.",
     "styleVariant": "romantic"
   },
   {
@@ -1935,7 +1935,7 @@
     "id": 277,
     "date": "2027-09-26",
     "category": "Liebe & Wertschätzung",
-    "text": "Du verstehst mich oft ganz ohne Erklärungen – ein Blick zwischen uns genügt.",
+    "text": "Zwischen uns braucht es oft gar keine großen Erklärungen – wir sind einfach auf derselben Wellenlänge.",
     "styleVariant": "romantic"
   },
   {
@@ -2299,7 +2299,7 @@
     "id": 329,
     "date": "2027-11-17",
     "category": "Zukunft & Träume",
-    "text": "Es berührt mich so sehr, wie du unsere besonderen Tage mit so viel Gefühl füllst.",
+    "text": "Ich liebe es, mit wie viel Gefühl du unsere besonderen Tage zu etwas Unvergesslichem machst.",
     "styleVariant": "romantic"
   },
   {
@@ -2355,7 +2355,7 @@
     "id": 337,
     "date": "2027-11-25",
     "category": "Alltag & Geborgenheit",
-    "text": "Mit jedem neuen Morgen wickelst du mich ein weiteres Stück um den Finger.",
+    "text": "Mit jedem neuen Morgen verliebe ich mich noch ein kleines bisschen mehr in dich.",
     "styleVariant": "romantic"
   },
   {
@@ -2516,7 +2516,7 @@
     "id": 360,
     "date": "2027-12-18",
     "category": "Zukunft & Träume",
-    "text": "Du bist meine Gegenwart, meine Zukunft und mein größtes Glück.",
+    "text": "Du bist meine Gegenwart, meine Zukunft und der wichtigste Mensch in meinem Leben.",
     "styleVariant": "romantic"
   },
   {

@@ -8,7 +8,7 @@ const messages = JSON.parse(fs.readFileSync(filePath, 'utf8'));
 const updates = {
   // === 1. The 36 Mandatory Entries from Prompt 2 (plus the 9 personal insider days) ===
   2: 'Dein Lachen ist mein liebster Klang auf der ganzen Welt – selbst an grauen Tagen bringst du mich damit sofort zum Lächeln.',
-  29: 'Mein Hase, egal wie voll der Kopf nach einem langen Tag ist – sobald ich dich sehe, ist plötzlich wieder alles leicht.',
+  29: 'Mein Hase, egal, wie voll der Kopf nach einem langen Tag ist – sobald ich dich sehe, ist plötzlich wieder alles leicht.',
   41: 'Alles Liebe zum Geburtstag, mein Schatz – heute feiern wir den wunderbarsten Menschen in meinem Leben, und ich bin unendlich dankbar für jedes Jahr an deiner Seite.',
   53: 'Alles Liebe zum Valentinstag, meine große Liebe – eigentlich bräuchte es diesen Tag gar nicht, weil ich dir am liebsten jeden Tag zeigen will, wie viel du mir bedeutest.',
   79: 'Ich schmunzle jedes Mal heimlich, wenn du Herd, Haustür oder Tasche zum dritten Mal kontrollierst – genau diese süße Macke gehört für mich einfach zu dir, mein Hase.',
@@ -23,7 +23,7 @@ const updates = {
   187: 'Manche kaufen einfach Blumen, ich programmiere halbe Nächte lang Apps und Pinnwände für dich – und du lächelst trotzdem liebevoll über meinen Technik-Fimmel.',
   194: 'Alles Liebe zu unserem Hochzeitstag, mein Schatz – dich zu heiraten war die beste Entscheidung meines Lebens, und ich würde jeden Tag wieder „Ja“ zu dir sagen.',
   205: 'Mit dir möchte ich nicht nur die nächsten Jahre, sondern ein ganzes langes Leben teilen – bis wir irgendwann beide graue Haare haben.',
-  206: 'Selbst wenn draußen alles drunter und drüber geht, reicht ein kurzer Abend mit dir, um die Welt wieder geradezurücken.',
+  206: 'Nach einem richtig chaotischen Tag reicht ein ruhiger Abend mit dir, um die Welt wieder geradezurücken.',
   215: 'Mit dir können wir uns auf eines immer verlassen: Bei uns bleibt garantiert kein Fenster offen und kein Licht an – und ich liebe dich auch für den fünften Kontrollblick.',
   216: 'Dein Feingefühl und deine Empathie machen dich zu einem Menschen, den man einfach nur bewundern kann.',
   217: 'Weißt du eigentlich, wie sehr ich es liebe, dass du meine verrückten Ideen nicht nur mitmachst, sondern richtig feierst?',
@@ -41,7 +41,7 @@ const updates = {
   309: 'Sanftheit und Stärke gehören bei dir untrennbar zusammen – genau das macht dich so besonders.',
   317: 'Manchmal sind es die ganz unscheinbaren Augenblicke – ein kurzer Blick quer durchs Zimmer –, in denen ich mich neu in dich verliebe.',
   319: 'Du schaffst es hundertmal am Tag, mich einfach so zum Lächeln zu bringen.',
-  329: 'Es berührt mich so sehr, wie du unsere besonderen Tage mit so viel Gefühl füllst.',
+  329: 'Ich liebe es, mit wie viel Gefühl du unsere besonderen Tage zu etwas Unvergesslichem machst.',
   331: 'Mit dir verbinde ich alles, was sich nach Glück anfühlt: Geborgenheit, Vorfreude und echtes Ankommen.',
   334: 'Weißt du eigentlich, dass „Mein Hase“ für mich kein normaler Spitzname mehr ist, sondern das schönste Wort für Zuhause?',
   339: 'Deine gute Laune am Wochenende steckt mich jedes Mal an und macht sogar graue Tage leicht.',
@@ -98,7 +98,7 @@ const updates = {
   174: 'Die Geborgenheit, die ich bei dir spüre, ist das Schönste, was mir im Leben passieren konnte.',
   177: 'Mit wie viel Hingabe du die Dinge anpackst, die dir am Herzen liegen, ist einfach bewundernswert.',
   178: 'Wenn wir zusammen lachen, bis der Bauch wehtut, weiß ich: Es gibt keinen Menschen, mit dem ich lieber Zeit verbringe.', // breaks similarity with 24
-  179: 'Mit kleinen, unverhofften Aufmerksamkeiten zauberst du mir das schönste Lächeln ins Gesicht.',
+  179: 'Mit kleinen, unverhofften Aufmerksamkeiten machst du mir mitten am Tag die größte Freude.',
   180: 'Mit deiner Güte und Menschlichkeit machst du die Welt um uns herum ein Stückchen wärmer.',
   186: 'Dein kluger Kopf und dein gesunder Menschenverstand beeindrucken mich zutiefst.',
   189: 'Wenn du so herrlich fröhlich bist, ist jede schlechte Laune im Nu verflogen.',
@@ -150,7 +150,7 @@ const updates = {
   330: 'Wie viel Herzblut du in unser gemeinsames Zuhause steckst, berührt mich jeden Tag.',
   333: 'Wie unkompliziert du bist und wie schön du von Natur aus strahlst, haut mich jedes Mal um.',
   336: 'Dass du mich selbst dann verstehst, wenn ich mal wortkarg bin, zeigt mir, wie nah wir uns sind.',
-  337: 'Mit jedem neuen Morgen wickelst du mich ein weiteres Stück um den Finger.',
+  337: 'Mit jedem neuen Morgen verliebe ich mich noch ein kleines bisschen mehr in dich.',
   342: 'Morgens neben dir aufzuwachen ist der schönste Start in jeden neuen Tag.',
   343: 'Mit jedem Tag, der vergeht, spüre ich: Meine Liebe zu dir wächst stetig weiter.',
   345: 'Dein Lachen hallt in mir nach – den ganzen Tag lang.',
@@ -172,8 +172,18 @@ const updates = {
   310: 'Du bist mein größter Rückhalt und gleichzeitig der ehrlichste Mensch in meinem Leben – und genau das liebe ich an dir.',
   354: 'Wenn ich mir die Welt noch einmal aussuchen dürfte, würde ich sie jedes Mal wieder mit dir teilen.',
   359: 'Jeder einzelne Tag an deiner Seite zeigt mir, wie viel Glück ich mit dir habe.',
-  360: 'Du bist meine Gegenwart, meine Zukunft und mein größtes Glück.',
-  363: 'Meine Traumfrau, meine beste Freundin und mein Lebensmensch – all das bist du für mich.'
+  360: 'Du bist meine Gegenwart, meine Zukunft und der wichtigste Mensch in meinem Leben.',
+  363: 'Meine Traumfrau, meine beste Freundin und mein Lebensmensch – all das bist du für mich.',
+  9: 'Du bist mein Ruhepol in turbulenten Zeiten und mein sicherer Hafen, egal, wie stürmisch die Welt da draußen wird.',
+  24: 'Egal, wo auf der Welt wir uns befinden – wenn du bei mir bist, bin ich zu Hause.',
+  25: 'Ich liebe es, wie viele schöne Ideen du immer hast und wie besonders jeder Moment mit dir wird.',
+  69: 'Dein Duft ist für mich wie ein Gefühl von Zuhause, egal, wo ich gerade bin.',
+  106: 'Mit dir an meiner Seite weiß ich, dass echte Liebe nicht laut sein muss – sie steckt in jedem stillen Moment zwischen uns.',
+  118: 'Egal, welche Stürme das Leben bringt: Hand in Hand mit dir habe ich vor nichts Angst.',
+  193: 'Mit dir gucke ich mir selbst denselben Film dreimal an, einfach nur, um deine Reaktionen zu sehen.',
+  195: 'Ich liebe es, wie wir selbst nach all den Jahren noch stundenlang reden können, ohne dass uns der Stoff ausgeht.',
+  197: 'Immer genau dann, wenn mir nicht nach Lachen zumute ist, bringst du mich mit deinem verschmitzten Humor zum Schmunzeln.',
+  277: 'Zwischen uns braucht es oft gar keine großen Erklärungen – wir sind einfach auf derselben Wellenlänge.'
 };
 
 let modifiedCount = 0;

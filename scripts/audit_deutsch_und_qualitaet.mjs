@@ -139,6 +139,12 @@ for (const word of bannedKIFloskeln) {
     kiHits++;
   }
 }
+for (const m of messages) {
+  if (/zauber\w*.*Lächeln.*Gesicht/i.test(m.text) || /Lächeln.*Gesicht.*zauber/i.test(m.text)) {
+    console.error(`  ❌ KI-Floskel „Lächeln ins Gesicht zaubern“ in Tag ${m.id}: "${m.text}"`);
+    kiHits++;
+  }
+}
 
 assert(bannedHits === 0, `0 Treffer auf Rechtschreibfehler, Spoiler & verbotene Denglisch-Begriffe (Treffer: ${bannedHits})`);
 assert(kiHits === 0, `0 Treffer auf verbotene KI-Floskeln in messages.json (Treffer: ${kiHits})`);

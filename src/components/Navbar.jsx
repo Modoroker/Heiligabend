@@ -90,9 +90,9 @@ export default function Navbar({
           {/* Bonus Secret Messages Gift Modal 🎁 (Fixed size to never squash!) */}
           <button
             onClick={onOpenBonusModal}
-            aria-label="Geheimpost öffnen"
+            aria-label="Besondere Briefe öffnen"
             className="w-8 h-8 rounded-full bg-rosegold-500/20 border border-rosegold-500/40 hover:bg-rosegold-500/30 transition-all flex items-center justify-center flex-shrink-0 shadow-sm p-1 active:scale-95"
-            title="Geheimpost öffnen 🎁"
+            title="Besondere Briefe öffnen 🎁"
           >
             <img src="/sprites/gift-box.png" alt="Geschenk" className="w-5 h-5 object-contain animate-bounce pointer-events-none" />
           </button>

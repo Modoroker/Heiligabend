@@ -310,7 +310,7 @@ async function runHumanUXSuite() {
 
     try {
       // Open Bonus Messages modal
-      const giftBtn = page.locator('button[aria-label*="Geheimpost"]').first();
+      const giftBtn = page.locator('button[aria-label*="Besondere Briefe"]').first();
       await giftBtn.click();
       await page.waitForTimeout(700);
 

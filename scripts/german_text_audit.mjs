@@ -388,7 +388,7 @@ try {
   extractedTexts.dailyView.push({ label: 'Aufgedeckte Tages-Botschaft (Tag 1)', text: dailyText });
 
   // Bonus Modal
-  await page.click('button[aria-label*="Geheimpost"]');
+  await page.click('button[aria-label*="Besondere Briefe"]');
   await page.waitForTimeout(500);
   const bonusHeader = await page.locator('h3:has-text("Geheimpost")').innerText().catch(() => '');
   extractedTexts.bonusModal.push({ label: 'Bonus-Modal Überschrift', text: bonusHeader });
@@ -486,7 +486,7 @@ let md = `# Alle Texte der PWA „365 Gründe, warum ich dich liebe ❤️“ zu
 - **Logo-Tooltip:** \`365 Gründe, warum ich dich liebe ❤️\`
 - **Sichtbarer Header-Titel:** \`365 Gründe, warum ich dich liebe\`
 - **Herzen fangen Minispiel-Button (Aria-Label):** \`Minispiel „Herzen fangen“ öffnen\` (Tooltip: \`Herzen fangen spielen 🎮\`)
-- **Geheimpost Geschenkbox-Button (Aria-Label):** \`Geheimpost öffnen\` (Tooltip: \`Geheimpost öffnen 🎁\`)
+- **Besondere Briefe Geschenkbox-Button (Aria-Label):** \`Besondere Briefe öffnen\` (Tooltip: \`Besondere Briefe öffnen 🎁\`)
 - **Fortschritts-Badge:** \`{opened} / 365\` (Aria-Label: \`Fortschritt: {opened} von 365 Gründen entdeckt\`)
 - **Admin-Badge (nur bei aktivem Override):** \`Admin\` (Aria-Label & Tooltip: \`Admin-Freigabe zurücksetzen\`)
 - **Tabs:** \`Tagesbotschaft\` (#tab-daily) & \`Kalender & Übersicht\` (#tab-calendar)
