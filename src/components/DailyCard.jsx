@@ -132,7 +132,7 @@ export default function DailyCard({
                       ? 'text-red-400 bg-red-500/10'
                       : 'text-slate-400 hover:text-rosegold-300 hover:bg-slate-800/50'
                   }`}
-                  title="Zu Favoriten hinzufügen"
+                  title={isFavorite ? "Aus Favoriten entfernen" : "Zu Favoriten hinzufügen"}
                 >
                   <Heart className={`w-5 h-5 ${isFavorite ? 'fill-red-400' : ''}`} />
                 </button>

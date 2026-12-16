@@ -75,7 +75,7 @@ export default function BonusMessagesModal({ isOpen, onClose, openedCount, strea
                   Geheimpost
                 </h3>
                 <span className="text-xs text-slate-300 block truncate font-medium">
-                  {adminBypass ? '✨ Admin-Modus: Alle 7 Briefe freigeschaltet' : 'Überraschungs-Extra-Post für Nina'}
+                  {adminBypass ? '✨ Admin-Modus: Alle 7 Briefe freigeschaltet' : 'Besondere Briefe für dich'}
                 </span>
               </div>
             </div>

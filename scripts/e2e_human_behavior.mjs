@@ -359,7 +359,7 @@ async function runSuiteForEngine(engineName, browserType, baseUrl) {
       // Body Scroll-Lock & Escape
       assert.strictEqual(await page.evaluate(() => document.body.style.overflow), 'hidden', 'Body Scroll-Lock aktiv bei offenem PIN-Modal');
       await page.keyboard.press('Escape');
-      await page.waitForTimeout(300);
+      await page.waitForFunction(() => document.body.style.overflow === '', null, { timeout: 2000 });
       assert.strictEqual(await page.evaluate(() => document.body.style.overflow), '', 'Body Scroll-Lock nach Escape aufgehoben');
 
       // Admin Login

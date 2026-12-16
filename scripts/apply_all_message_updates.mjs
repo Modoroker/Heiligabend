@@ -7,7 +7,7 @@ const messages = JSON.parse(fs.readFileSync(filePath, 'utf8'));
 // Exact text replacements dictionary
 const updates = {
   // === 1. The 36 Mandatory Entries from Prompt 2 (plus the 9 personal insider days) ===
-  2: 'Dein Lachen ist mein liebster Klang auf der ganzen Welt – selbst an grauen Tagen zauberst du mir damit sofort ein Lächeln ins Gesicht.',
+  2: 'Dein Lachen ist mein liebster Klang auf der ganzen Welt – selbst an grauen Tagen bringst du mich damit sofort zum Lächeln.',
   29: 'Mein Hase, egal wie voll der Kopf nach einem langen Tag ist – sobald ich dich sehe, ist plötzlich wieder alles leicht.',
   41: 'Alles Liebe zum Geburtstag, mein Schatz – heute feiern wir den wunderbarsten Menschen in meinem Leben, und ich bin unendlich dankbar für jedes Jahr an deiner Seite.',
   53: 'Alles Liebe zum Valentinstag, meine große Liebe – eigentlich bräuchte es diesen Tag gar nicht, weil ich dir am liebsten jeden Tag zeigen will, wie viel du mir bedeutest.',
@@ -32,7 +32,7 @@ const updates = {
   244: 'Ich bewundere, mit wie viel Herz, Wissen und Disziplin du für andere da bist – deine Augen leuchten immer, wenn du jemandem helfen kannst, und das liebe ich so an dir.',
   245: 'Unsere Gespräche bis spät in die Nacht gehören zu den Momenten, die ich für nichts auf der Welt eintauschen würde.',
   251: 'Wenn wir unterwegs sind und kurz deine Hand meine sucht, fühlt sich alles sofort ruhig und richtig an.',
-  274: 'Egal ob beim Kaffee am Morgen oder beim Feierabend auf der Couch – neben dir ist mein Lieblingsplatz.',
+  274: 'Egal, ob morgens am Frühstückstisch oder abends auf der Couch – neben dir ist mein Lieblingsplatz.',
   280: 'Du merkst oft schon an einem einzigen Satz von mir, wie es mir wirklich geht – diese Nähe ist unbezahlbar.',
   288: 'Ich bewundere, wie liebevoll du verzeihen kannst und wie wir nach kleinen Reibereien immer wieder zueinanderfinden.',
   293: 'Wenn du dich in ein Thema richtig reinfuchst, leuchten deine Augen – ich könnte dir dabei ewig zusehen.',
@@ -40,7 +40,7 @@ const updates = {
   306: 'Mit dir fühlen sich selbst lange Autofahrten, Wartezeiten und graue Montage irgendwie nach uns beiden an.',
   309: 'Sanftheit und Stärke gehören bei dir untrennbar zusammen – genau das macht dich so besonders.',
   317: 'Manchmal sind es die ganz unscheinbaren Augenblicke – ein kurzer Blick quer durchs Zimmer –, in denen ich mich neu in dich verliebe.',
-  319: 'Du schaffst es hundertmal am Tag, mir einfach so ein Lächeln ins Gesicht zu zaubern.',
+  319: 'Du schaffst es hundertmal am Tag, mich einfach so zum Lächeln zu bringen.',
   329: 'Es berührt mich so sehr, wie du unsere besonderen Tage mit so viel Gefühl füllst.',
   331: 'Mit dir verbinde ich alles, was sich nach Glück anfühlt: Geborgenheit, Vorfreude und echtes Ankommen.',
   334: 'Weißt du eigentlich, dass „Mein Hase“ für mich kein normaler Spitzname mehr ist, sondern das schönste Wort für Zuhause?',
@@ -95,7 +95,7 @@ const updates = {
   167: 'Mit dir an meiner Seite lerne ich, wie wertvoll der Moment im Hier und Jetzt wirklich ist.',
   168: 'Deine Sanftheit in rauen Zeiten tut mir unendlich gut.',
   171: 'Wie du dich für deine Ideen begeistern kannst und andere mitreißt, fasziniert mich jeden Tag.', // breaks similarity with 303
-  174: 'Deine Geborgenheit ist das Schönste, was mir im Leben passieren konnte.',
+  174: 'Die Geborgenheit, die ich bei dir spüre, ist das Schönste, was mir im Leben passieren konnte.',
   177: 'Mit wie viel Hingabe du die Dinge anpackst, die dir am Herzen liegen, ist einfach bewundernswert.',
   178: 'Wenn wir zusammen lachen, bis der Bauch wehtut, weiß ich: Es gibt keinen Menschen, mit dem ich lieber Zeit verbringe.', // breaks similarity with 24
   179: 'Mit kleinen, unverhofften Aufmerksamkeiten zauberst du mir das schönste Lächeln ins Gesicht.',
@@ -143,7 +143,7 @@ const updates = {
   315: 'Mit deiner Zuversicht vertreibst du jede trübe Wolke im Handumdrehen.',
   318: 'Dass wir so offen und ehrlich über alles reden können, ist das größte Fundament zwischen uns.',
   321: 'Dich fest im Arm zu halten ist für mich das schönste Gefühl nach einem langen Tag.',
-  322: 'Egal was ich tagsüber mache – in Gedanken bin ich ständig bei dir.',
+  322: 'Egal, was ich tagsüber mache – in Gedanken bin ich ständig bei dir.',
   324: 'Deine Bescheidenheit und dein feiner Charakter machen dich so liebenswert.',
   325: 'Seit wir zusammen sind, ist das Leben so viel reicher, bunter und lebendiger.',
   327: 'Wenn du mich im Kerzenschein anlächelst, ist das für mich der Inbegriff von Romantik.',
@@ -157,7 +157,23 @@ const updates = {
   348: 'Deine Warmherzigkeit ist wie eine warme Decke an einem stürmischen Winterabend.',
   356: 'Deine Arme sind das Zuhause, in dem ich für immer bleiben möchte.',
   358: 'Tag für Tag beweist du mir aufs Neue, wie tief und grenzenlos echte Liebe ist.', // aufs Neue instance 2
-  362: 'Zusammen mit dir habe ich das feste Vertrauen, dass wir jede Hürde im Leben meistern.'
+  362: 'Zusammen mit dir habe ich das feste Vertrauen, dass wir jede Hürde im Leben meistern.',
+
+  // === 3. Final Female/Native-Speaker Lektorat Polish ===
+  68: 'Dir kann ich alles anvertrauen – und bei dir kann ich ganz ich selbst sein, ohne Maske und ohne Zweifel.',
+  128: 'Wie geduldig und aufmerksam du auf andere eingehst, zeigt jeden Tag deine wundervolle Art.',
+  185: 'Wie viel Liebe du in kleine Überraschungen im Alltag steckst, macht mich jedes Mal sprachlos.',
+  202: 'Mit dir fühlt sich selbst ein ganz gewöhnlicher Wochentag wie ein kleiner Urlaub an.',
+  254: 'Wie wir unsere schönsten Augenblicke gemeinsam festhalten, schenkt uns Erinnerungen fürs ganze Leben.',
+  257: 'Ein kleiner Zettel mit ein paar lieben Worten von dir – und schon ist mein Tag gerettet.',
+  258: 'Deine Natürlichkeit und Echtheit machen dich für mich zur schönsten Frau der Welt.',
+  281: 'Ein kurzes Herzchen von dir mitten am Tag reicht, und ich muss sofort schmunzeln.',
+  289: 'Wenn wir abends auf der Couch einfach noch ein bisschen quatschen, vergesse ich jeden Alltagsstress.',
+  310: 'Du bist mein größter Rückhalt und gleichzeitig der ehrlichste Mensch in meinem Leben – und genau das liebe ich an dir.',
+  354: 'Wenn ich mir die Welt noch einmal aussuchen dürfte, würde ich sie jedes Mal wieder mit dir teilen.',
+  359: 'Jeder einzelne Tag an deiner Seite zeigt mir, wie viel Glück ich mit dir habe.',
+  360: 'Du bist meine Gegenwart, meine Zukunft und mein größtes Glück.',
+  363: 'Meine Traumfrau, meine beste Freundin und mein Lebensmensch – all das bist du für mich.'
 };
 
 let modifiedCount = 0;

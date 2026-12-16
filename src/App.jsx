@@ -62,7 +62,7 @@ export default function App() {
   // Current day data (with graceful fallback while messages are loading)
   const todayMessage = (messages && messages.length > 0)
     ? (messages.find((m) => m.id === currentDayIndex) || messages[0])
-    : { id: currentDayIndex, text: 'Lädt Liebesbotschaft...', category: 'Liebe & Wertschätzung', date: '2026-12-24' };
+    : { id: currentDayIndex, text: 'Liebesbotschaft wird geladen...', category: 'Liebe & Wertschätzung', date: '2026-12-24' };
 
   const isTodayUnlocked = isDayUnlocked(currentDayIndex);
   const countdown = getTimeUntilUnlock(currentDayIndex);
