@@ -216,7 +216,7 @@
 | **Tag 14** | 2027-01-06 | Bei dir muss ich nie überlegen, wie ich gerade wirken sollte. Ich darf einfach Dennis sein – mit meinen verrückten Einfällen, meinen Launen und allem, was dazugehört. Danke, dass du genau diesen Menschen liebst. |
 | **Tag 15** | 2027-01-07 | Deine Nähe ist alles, was ich brauche, um mich vollkommen glücklich und geborgen zu fühlen. |
 | **Tag 16** | 2027-01-08 | Jedes Mal, wenn du den Raum betrittst, spüre ich noch genau dieselben Schmetterlinge im Bauch wie am ersten Tag. |
-| **Tag 17** | 2027-01-09 | Du schaffst es, aus einem ganz normalen Abend mit Decke, einer Cola light oder kaltem Kaffee und irgendeiner Serie im Hintergrund die entspanntesten Stunden der Woche zu machen. Wie machst du das eigentlich? |
+| **Tag 17** | 2027-01-09 | Du schaffst es, aus einem ganz normalen Abend mit Decke, einer Cola light und „Hubert und Staller“ im Hintergrund die entspanntesten Stunden der Woche zu machen. Wie machst du das eigentlich? |
 | **Tag 18** | 2027-01-10 | Deine Augen haben so eine liebevolle Wärme, in der ich mich jedes Mal verliere. |
 | **Tag 19** | 2027-01-11 | Du kannst dich so ehrlich und wunderschön über die kleinen Dinge im Leben freuen. |
 | **Tag 20** | 2027-01-12 | Deine Hilfsbereitschaft und dein offenes Wesen sind einfach beispielhaft. |

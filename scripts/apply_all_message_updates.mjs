@@ -187,7 +187,7 @@ const updates = {
 
   // === 4. Personal Weihnachten & Anti-Cliché Overhaul (2026-12-23) ===
   14: 'Bei dir muss ich nie überlegen, wie ich gerade wirken sollte. Ich darf einfach Dennis sein – mit meinen verrückten Einfällen, meinen Launen und allem, was dazugehört. Danke, dass du genau diesen Menschen liebst.',
-  17: 'Du schaffst es, aus einem ganz normalen Abend mit Decke, einer Cola light oder kaltem Kaffee und irgendeiner Serie im Hintergrund die entspanntesten Stunden der Woche zu machen. Wie machst du das eigentlich?',
+  17: 'Du schaffst es, aus einem ganz normalen Abend mit Decke, einer Cola light und „Hubert und Staller“ im Hintergrund die entspanntesten Stunden der Woche zu machen. Wie machst du das eigentlich?',
   31: 'Manchmal kommst du einfach kurz vorbei, streichst mir über den Arm oder gibst mir einen Kuss auf die Stirn – und sofort fällt der ganze Tag von mir ab. Das kannst nur du.',
   47: 'Dir kann ich auch die Gedanken erzählen, die ich sonst eher für mich behalte. Bei dir muss ich nichts erklären, nichts schönreden und nichts verstecken.',
   49: 'Ich habe früher nie verstanden, was Leute mit „angekommen sein“ meinen. Seit dir weiß ich es: Es ist kein Ort. Es ist, wenn du die Tür aufmachst und sagst: „Da bist du ja.“',
