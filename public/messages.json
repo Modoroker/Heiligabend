@@ -101,7 +101,7 @@
     "id": 15,
     "date": "2027-01-07",
     "category": "Dankbarkeit & Glück",
-    "text": "Wenn du einfach neben mir sitzt und gar nichts Spektakuläres passiert, bin ich genau da, wo ich sein will.",
+    "text": "Wenn du nah bei mir bist, ist im Kopf einfach Ruhe. Mehr brauch ich oft gar nicht.",
     "styleVariant": "sparkle"
   },
   {
@@ -311,7 +311,7 @@
     "id": 45,
     "date": "2027-02-06",
     "category": "Dankbarkeit & Glück",
-    "text": "Danke, dass du das Ganze hier mit mir durchziehst – auch an den Tagen, an denen ich mal anstrengend bin.",
+    "text": "Mit dir ist mein Leben halt einfach besser. Klingt simpel, ist aber so.",
     "styleVariant": "romantic"
   },
   {
@@ -444,7 +444,7 @@
     "id": 64,
     "date": "2027-02-25",
     "category": "Zukunft & Träume",
-    "text": "Seit wir zusammen sind, nehme ich manche Dinge nicht mehr ganz so verbissen – du tust mir da echt gut.",
+    "text": "Du siehst manche Sachen ganz anders als ich. Am Anfang hat mich das irritiert, heute hilft mir das oft.",
     "styleVariant": "romantic"
   },
   {
@@ -528,7 +528,7 @@
     "id": 76,
     "date": "2027-03-09",
     "category": "Humor & Lachen",
-    "text": "Am Anfang war es Verknalltheit – heute ist es mir noch viel lieber, weil ich dich wirklich kenne.",
+    "text": "Liebe ist bei uns kein Film. Es ist halt jeden Tag füreinander da sein. Und genau das passt zu uns.",
     "styleVariant": "romantic"
   },
   {
@@ -759,7 +759,7 @@
     "id": 109,
     "date": "2027-04-11",
     "category": "Liebe & Wertschätzung",
-    "text": "Selbst nach all der Zeit werde ich kurz albern, wenn du mich bestimmt anguckst – und gleichzeitig hab ich nirgends mehr Ruhe.",
+    "text": "Du kannst mich immer noch nervös machen wie am Anfang. Und gleichzeitig bin ich bei dir am entspanntesten. Komische Mischung, aber ich mag sie.",
     "styleVariant": "romantic"
   },
   {
@@ -899,7 +899,7 @@
     "id": 129,
     "date": "2027-05-01",
     "category": "Alltag & Geborgenheit",
-    "text": "Selbst wenn ich gerade alles schwarzsehe, findest du noch irgendeinen Grund, warum es schon halb so schlimm ist.",
+    "text": "Wenn ich mal nur das Schlechte sehe, holst du mich da wieder raus. Meistens mit einem einzigen Satz.",
     "styleVariant": "romantic"
   },
   {
@@ -1067,7 +1067,7 @@
     "id": 153,
     "date": "2027-05-25",
     "category": "Alltag & Geborgenheit",
-    "text": "Wenn wir was abmachen, dann gilt das. Ich muss mir bei dir nie zweimal überlegen, ob es klappt.",
+    "text": "Auf dich kann ich mich verlassen. Punkt. Das gibt mir mehr Sicherheit als alles andere.",
     "styleVariant": "romantic"
   },
   {
@@ -1165,7 +1165,7 @@
     "id": 167,
     "date": "2027-06-08",
     "category": "Erinnerungen & Momente",
-    "text": "Wegen dir hetze ich nicht mehr nur zum nächsten Termin, sondern kriege auch mal mit, was gerade passiert.",
+    "text": "Früher war ich immer schon beim nächsten Plan. Mit dir genieß ich auch mal einfach den Moment, wo wir gerade sind.",
     "styleVariant": "romantic"
   },
   {
@@ -2033,7 +2033,7 @@
     "id": 291,
     "date": "2027-10-10",
     "category": "Alltag & Geborgenheit",
-    "text": "Langweilig wird es mit dir jedenfalls nicht – dafür hast du eh viel zu viel Energie.",
+    "text": "Mit dir wird es nie langweilig. Du hast Temperament, mein Hase, und ich liebe das an dir.",
     "styleVariant": "romantic"
   },
   {
@@ -2313,7 +2313,7 @@
     "id": 331,
     "date": "2027-11-19",
     "category": "Dankbarkeit & Glück",
-    "text": "Kurz gesagt: Wenn ich an uns zwei denke, habe ich kein Bauchgrummeln, sondern nur Bock auf mehr.",
+    "text": "Glück ist für mich nichts Großes mehr. Es ist heimkommen, du bist da, alles ist gut.",
     "styleVariant": "romantic"
   },
   {
@@ -2397,7 +2397,7 @@
     "id": 343,
     "date": "2027-12-01",
     "category": "Liebe & Wertschätzung",
-    "text": "Ein Jahr näher dran an alt und grau – und ehrlich gesagt mag ich dich heute noch lieber als damals.",
+    "text": "Wir sind jetzt schon fast ein Jahr mit diesen Botschaften unterwegs, und ich liebe dich kein Stück weniger. Eher mehr.",
     "styleVariant": "romantic"
   },
   {
@@ -2453,7 +2453,7 @@
     "id": 351,
     "date": "2027-12-09",
     "category": "Dankbarkeit & Glück",
-    "text": "350 Gründe hast du schon geöffnet – und irgendwie gehen mir die Sachen, die ich an dir mag, noch lange nicht aus.",
+    "text": "350 Gründe hast du schon gelesen – und ich bin immer noch für jeden Tag mit dir dankbar.",
     "styleVariant": "romantic"
   },
   {
@@ -2502,7 +2502,7 @@
     "id": 358,
     "date": "2027-12-16",
     "category": "Humor & Lachen",
-    "text": "Nach fast einem ganzen Jahr bin ich mir sicherer denn je: Das hier mit dir ist nicht bloß Glück, sondern für echt.",
+    "text": "Tag 358 – jeden Tag ein Grund, und mir fallen immer noch neue ein. Das sagt eigentlich alles.",
     "styleVariant": "romantic"
   },
   {
@@ -2516,7 +2516,7 @@
     "id": 360,
     "date": "2027-12-18",
     "category": "Zukunft & Träume",
-    "text": "Ohne groß zu übertreiben: Du bist der wichtigste Mensch in meinem Leben, mein Hase.",
+    "text": "Ohne groß zu übertreiben: Du bist der wichtigste Mensch in meinem Leben.",
     "styleVariant": "romantic"
   },
   {
@@ -2537,7 +2537,7 @@
     "id": 363,
     "date": "2027-12-21",
     "category": "Zukunft & Träume",
-    "text": "Beste Freundin, Ehefrau und die Person, mit der ich auch in 40 Jahren noch Blödsinn machen will.",
+    "text": "Meine Frau, meine beste Freundin, mein Hase. Mehr brauch ich nicht.",
     "styleVariant": "romantic"
   },
   {
