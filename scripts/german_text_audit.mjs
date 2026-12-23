@@ -457,7 +457,7 @@ let md = `# Alle Texte der PWA „365 Gründe, warum ich dich liebe ❤️“ zu
 | **Seitentitel** | \`365 Gründe, warum ich dich liebe ❤️\` | Browser-Tab & Lesezeichen |
 | **App-Kurzname (Manifest)** | \`365 Gründe\` (10 Zeichen) | Text unter dem PWA-Icon auf dem Handy |
 | **App-Vollname (Manifest)** | \`365 Gründe, warum ich dich liebe ❤️\` | Installations-Dialog |
-| **App-Beschreibung** | \`Ein Jahr voller Liebe und Wertschätzung für meine wundervolle Frau Nina.\` | PWA-Manifest & Browser-Stores |
+| **App-Beschreibung** | \`365 Tage, 365 ehrliche Gründe, warum ich dich liebe, Nina.\` | PWA-Manifest & Browser-Stores |
 | **WhatsApp Vorschau-Titel** | \`365 Gründe, warum ich dich liebe ❤️\` | WhatsApp / Social Media Link-Vorschau |
 | **WhatsApp Vorschau-Text** | \`365 persönliche Liebesbotschaften für Nina – jeden Tag ein neuer Grund.\` | Link-Beschreibung beim Teilen |
 

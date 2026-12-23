@@ -18,7 +18,7 @@ export default defineConfig({
         lang: 'de',
         name: '365 Gründe, warum ich dich liebe ❤️',
         short_name: '365 Gründe',
-        description: 'Ein Jahr voller Liebe und Wertschätzung für meine wundervolle Frau Nina.',
+        description: '365 Tage, 365 ehrliche Gründe, warum ich dich liebe, Nina.',
         theme_color: '#070B19',
         background_color: '#070B19',
         display: 'standalone',

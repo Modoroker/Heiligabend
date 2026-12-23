@@ -5,7 +5,7 @@
     "triggerValue": 10,
     "title": "🌟 10 Gründe entdeckt",
     "subtitle": "Freigeschaltet bei 10 entdeckten Gründen",
-    "text": "Die ersten 10 Gründe sind geöffnet! Zu sehen, wie du dich über meine Worte freust, bedeutet mir unendlich viel. Danke, dass du jeden einzelnen Tag heller machst, mein Hase. ❤️"
+    "text": "Die ersten 10 Gründe sind geöffnet! Schön, dass du hier reinschaust – und glaub mir, das Beste kommt erst noch. Danke, dass du jeden Tag mit mir gehst, mein Hase. ❤️"
   },
   {
     "id": "birthday_nina",
@@ -13,7 +13,7 @@
     "triggerValue": "02-02",
     "title": "🎂 Deine Geburtstagspost",
     "subtitle": "Freigeschaltet am 2. Februar",
-    "text": "Alles Liebe zum Geburtstag, meine wundervolle Nina! ❤️ Heute ist dein Tag, und ich wünsche dir von ganzem Herzen, dass du mindestens genauso viel Freude und Liebe zurückbekommst, wie du jeden Tag in mein Leben bringst. Ich bin unendlich froh, dich an meiner Seite zu haben – auf noch ganz viele gemeinsame Geburtstage! ❤️"
+    "text": "Alles Liebe zum Geburtstag, mein Hase! ❤️ Heute dreht sich alles um dich – kein Alltag, kein Stress, nur ein richtig schöner Tag. Ich bin froh, dass wir jedes Jahr zusammen älter werden und über denselben Quatsch lachen können. Auf dich! ❤️"
   },
   {
     "id": "valentine",
@@ -21,7 +21,7 @@
     "triggerValue": "02-14",
     "title": "💖 Deine Valentinstagspost",
     "subtitle": "Freigeschaltet am 14. Februar",
-    "text": "Alles Liebe zum Valentinstag, mein wundervoller Valentinsschatz! 💖 Heute schnappe ich dich mir einfach ganz fest, drücke dir tausend Küsse auf und feiere, wie unglaublich schön es ist, mein Leben mit dir zu teilen. Ich liebe dich von ganzem Herzen! ❤️"
+    "text": "Alles Liebe zum Valentinstag, mein Schatz! 💖 Kein großes Kitsch-Gedicht, sondern einfach Klartext: Ich bin froh, dass ich meinen Alltag genau mit dir teile – auch an den Tagen, an denen keine Herzen im Schaufenster hängen. ❤️"
   },
   {
     "id": "streak_50",
@@ -29,15 +29,15 @@
     "triggerValue": 50,
     "title": "🔥 50 Gründe entdeckt",
     "subtitle": "Freigeschaltet bei 50 entdeckten Gründen",
-    "text": "Schon 50 Gründe gelesen! Ein richtig schönes kleines Jubiläum. Danke für dein Lächeln, deine Wärme und all die kleinen Momente mit dir – du bist einfach unbezahlbar."
+    "text": "Schon 50 Gründe gelesen! Danke, dass du jeden Tag kurz reinschaust – und vor allem für all die Kleinigkeiten, die du für uns beide machst, ohne dass es jemand mitkriegt."
   },
   {
     "id": "anniversary",
     "triggerType": "date",
     "triggerValue": "07-05",
-    "title": "💍 Unser Hochzeitstag – ein Versprechen für immer",
+    "title": "💍 Unser Hochzeitstag",
     "subtitle": "Freigeschaltet am 5. Juli",
-    "text": "Alles Liebe zum Hochzeitstag, meine Traumfrau! 💍 Was wir seit unserem großen Tag schon alles gemeinsam erlebt, gemeistert und gelacht haben, macht mich einfach nur stolz und glücklich. Ich bin unendlich dankbar für jedes gemeinsame Jahr mit dir – und freue mich auf alles, was noch vor uns liegt! ❤️"
+    "text": "Alles Liebe zum Hochzeitstag, mein Hase! 💍 Wenn ich zurückschaue, was wir seit unserem großen Tag schon alles zusammen erlebt und gemeistert haben – und wie viel wir dabei gelacht haben –, dann bin ich einfach stolz auf uns. Ich würde dich jeden Tag wieder heiraten. ❤️"
   },
   {
     "id": "streak_100",
@@ -45,7 +45,7 @@
     "triggerValue": 100,
     "title": "🏆 100 Gründe, dich zu lieben",
     "subtitle": "Freigeschaltet bei 100 entdeckten Gründen",
-    "text": "Dreistellig! 100 Gründe hast du schon geöffnet – und mir würden ohne zu zögern noch zehntausend weitere einfallen, warum ich mein Leben mit niemand anderem teilen möchte als mit dir."
+    "text": "Dreistellig! 100 Gründe hast du schon offen – und mir würden sofort noch hundert weitere einfallen. Schön, dass es uns beide gibt."
   },
   {
     "id": "streak_365",
@@ -53,6 +53,6 @@
     "triggerValue": 365,
     "title": "👑 Alle 365 Gründe entdeckt",
     "subtitle": "Freigeschaltet bei allen 365 Gründen",
-    "text": "365 von 365 – ein ganzes Jahr voller kleiner Liebeserklärungen. 👑 Und das Beste daran: Nach Tag 365 geht unsere Geschichte erst richtig weiter. Ich liebe dich – heute, morgen und für immer, mein Hase. ❤️"
+    "text": "365 von 365 – ein ganzes Jahr hast du dich durch diese App geklickt. 👑 Und das Beste: Morgen ist damit nicht Schluss, sondern es geht einfach weiter mit uns. Ich liebe dich, mein Hase. ❤️"
   }
 ]
