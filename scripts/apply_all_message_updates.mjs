@@ -7,7 +7,7 @@ const messages = JSON.parse(fs.readFileSync(filePath, 'utf8'));
 // Exact text replacements dictionary
 const updates = {
   // === 1. The 36 Mandatory Entries from Prompt 2 (plus the 9 personal insider days) ===
-  2: 'Dein Lachen ist mein liebster Klang auf der ganzen Welt – selbst an grauen Tagen bringst du mich damit sofort zum Lächeln.',
+  2: 'Erster Weihnachtstag mit dir, und ich weiß jetzt schon: Egal, was gestern unterm Baum lag – das Beste an Weihnachten sitzt gerade neben mir.',
   29: 'Mein Hase, egal, wie voll der Kopf nach einem langen Tag ist – sobald ich dich sehe, ist plötzlich wieder alles leicht.',
   41: 'Alles Liebe zum Geburtstag, mein Schatz – heute feiern wir den wunderbarsten Menschen in meinem Leben, und ich bin unendlich dankbar für jedes Jahr an deiner Seite.',
   53: 'Alles Liebe zum Valentinstag, meine große Liebe – eigentlich bräuchte es diesen Tag gar nicht, weil ich dir am liebsten jeden Tag zeigen will, wie viel du mir bedeutest.',
@@ -54,15 +54,15 @@ const updates = {
   365: '365 Tage, 365 kleine Liebesbotschaften und unendlich viele Gründe, dich zu lieben. Danke, dass es dich gibt, meine wunderbare Nina. Ich würde mich jeden Tag wieder für dich entscheiden – heute, morgen und für immer. ❤️',
 
   // === 2. Redactorial Anti-AI & Word Limit Reductions (aufs Neue, immer wieder, Herz) ===
-  1: 'An deiner Seite bin ich so glücklich, wie ich es mir früher nie hätte vorstellen können.',
-  7: 'Dein Lachen wärmt mich selbst an den kältesten Tagen.',
+  1: 'Frohe Weihnachten, mein Hase. Das hier ist kein normales Geschenk: Ab heute bekommst du 365 Tage lang jeden Tag einen Grund, warum ich dich liebe. Und ehrlich? 365 reichen dafür nicht mal ansatzweise.',
+  7: 'Ich liebe diese Tage zwischen den Jahren, an denen eigentlich gar nichts ansteht und ich trotzdem denke: Genau so will ich meine Zeit verbringen. Einfach nur mit dir.',
   13: 'Deine Herzlichkeit und deine Wärme machen mich jeden Tag zu einem besseren Menschen.',
   20: 'Deine Hilfsbereitschaft und dein offenes Wesen sind einfach beispielhaft.',
-  27: 'Deine Liebe gibt mir jeden Tag aufs Neue Kraft, Zuversicht und ein Lächeln.', // aufs Neue instance 1
+  27: 'Es bedeutet mir so viel, dass ich dir von jeder neuen Idee erzählen kann, selbst wenn ich noch keinen Plan habe, ob sie überhaupt klappt. Du hörst zu, denkst mit und lässt mich einfach mal spinnen.',
   37: 'Deine Fürsorge für die Menschen um dich herum berührt mich jedes Mal tief.',
   50: 'Deine Ehrlichkeit und deine Stärke inspirieren mich jeden Tag.',
   66: 'Wie stark du selbst in schwierigen Zeiten bleibst, berührt mich zutiefst.',
-  81: 'Mit deiner Herzlichkeit bringst du so viel Farbe und Wärme in unser Leben.',
+  81: 'Ich mag unsere kleinen Eigenheiten als Paar – Dinge, die für andere völlig unspektakulär sind, bei denen wir beide aber sofort wissen, was gemeint ist. Das ist unsere eigene kleine Welt.',
   83: 'Deine Neugier auf die Welt und wie du dich für Neues begeistern kannst, steckt mich immer wieder an.', // immer wieder instance 1
   84: 'Wie viel Mitgefühl du anderen Menschen schenkst, zeigt mir jeden Tag, was für ein wundervoller Mensch du bist.',
   88: 'Dass du mir so bedingungslos vertraust, gibt mir die Kraft, über mich selbst hinauszuwachsen.',
@@ -111,7 +111,7 @@ const updates = {
   213: 'Deine stille Stärke ist wie eine Superkraft, auf die ich mich blind verlassen kann.',
   218: 'Du holst mich immer wieder auf den Boden der Tatsachen zurück und erinnerst mich an das Wesentliche.', // immer wieder instance 2
   219: 'Wenn du voller Energie sprühst, reißt du mich einfach mit – wie ein kleines Feuerwerk.',
-  222: 'Dein Lächeln ist und bleibt mein allerliebster Anblick auf der Welt.',
+  222: 'Ich könnte dein Lächeln unter tausend anderen erkennen. Und es gibt keinen einzigen Tag, an dem ich es nicht sehen will.',
   225: 'An deiner Seite habe ich das gefunden, wonach ich mein ganzes Leben gesucht habe.',
   228: 'Mit welcher Ausdauer und Disziplin du an deinen Zielen arbeitest, macht mich unglaublich stolz auf dich.',
   230: 'Dass du so fest an unsere gemeinsame Zukunft glaubst, gibt mir jeden Tag neuen Rückenwind.',
@@ -121,7 +121,7 @@ const updates = {
   243: 'Mit deiner liebevollen Fürsorge gibst du mir jeden Tag das Gefühl, rundum behütet zu sein.',
   246: 'Mit deinem ganz eigenen Charme bringst du mich selbst im stressigsten Moment zum Lächeln.',
   249: 'Dass du so loyal zu mir stehst, ist eines der größten Geschenke überhaupt.',
-  252: 'Deine Liebe zieht sich wie ein roter Faden durch all meine Tage und gibt mir Halt.',
+  252: 'Manchmal schaue ich dich einfach kurz an, wenn du es gar nicht merkst, und denke: Wie habe ich das eigentlich verdient? Und dann lächelst du, als hättest du es doch gemerkt.',
   255: 'Wie feinfühlig du merkst, wenn jemand Hilfe braucht, berührt mich jedes Mal.',
   261: 'Wie klar du deine Gedanken formulierst und für deine Meinung einstehst, schätze ich enorm.',
   264: 'Wie sehr du für Familie und Zusammenhalt einstehst, macht unser gemeinsames Leben so wertvoll.',
@@ -145,7 +145,7 @@ const updates = {
   321: 'Dich fest im Arm zu halten ist für mich das schönste Gefühl nach einem langen Tag.',
   322: 'Egal, was ich tagsüber mache – in Gedanken bin ich ständig bei dir.',
   324: 'Deine Bescheidenheit und dein feiner Charakter machen dich so liebenswert.',
-  325: 'Seit wir zusammen sind, ist das Leben so viel reicher, bunter und lebendiger.',
+  325: 'Seit du da bist, sind selbst die nervigen Pflichten halb so schlimm. Wäsche, Aufräumen, Papierkram – mit dir wird da irgendwie immer ein Gespräch oder ein neuer Insider draus.',
   327: 'Wenn du mich im Kerzenschein anlächelst, ist das für mich der Inbegriff von Romantik.',
   330: 'Wie viel Herzblut du in unser gemeinsames Zuhause steckst, berührt mich jeden Tag.',
   333: 'Wie unkompliziert du bist und wie schön du von Natur aus strahlst, haut mich jedes Mal um.',
@@ -155,7 +155,7 @@ const updates = {
   343: 'Mit jedem Tag, der vergeht, spüre ich: Meine Liebe zu dir wächst stetig weiter.',
   345: 'Dein Lachen hallt in mir nach – den ganzen Tag lang.',
   348: 'Deine Warmherzigkeit ist wie eine warme Decke an einem stürmischen Winterabend.',
-  356: 'Deine Arme sind das Zuhause, in dem ich für immer bleiben möchte.',
+  356: 'Kurz vor dem Ende dieses Jahres will ich einfach mal Danke sagen – für all die selbstverständlichen Dinge, die du jeden Tag tust, und dafür, dass wir dieses Jahr so echt zusammen erlebt haben.',
   358: 'Tag für Tag beweist du mir aufs Neue, wie tief und grenzenlos echte Liebe ist.', // aufs Neue instance 2
   362: 'Zusammen mit dir habe ich das feste Vertrauen, dass wir jede Hürde im Leben meistern.',
 
@@ -183,7 +183,30 @@ const updates = {
   193: 'Mit dir gucke ich mir selbst denselben Film dreimal an, einfach nur, um deine Reaktionen zu sehen.',
   195: 'Ich liebe es, wie wir selbst nach all den Jahren noch stundenlang reden können, ohne dass uns der Stoff ausgeht.',
   197: 'Immer genau dann, wenn mir nicht nach Lachen zumute ist, bringst du mich mit deinem verschmitzten Humor zum Schmunzeln.',
-  277: 'Zwischen uns braucht es oft gar keine großen Erklärungen – wir sind einfach auf derselben Wellenlänge.'
+  277: 'Zwischen uns braucht es oft gar keine großen Erklärungen – wir sind einfach auf derselben Wellenlänge.',
+
+  // === 4. Personal Weihnachten & Anti-Cliché Overhaul (2026-12-23) ===
+  14: 'Bei dir muss ich nie überlegen, wie ich gerade wirken sollte. Ich darf einfach Dennis sein – mit meinen verrückten Einfällen, meinen Launen und allem, was dazugehört. Danke, dass du genau diesen Menschen liebst.',
+  17: 'Du schaffst es, aus einem ganz normalen Abend mit Decke, einer Cola light oder kaltem Kaffee und irgendeiner Serie im Hintergrund die entspanntesten Stunden der Woche zu machen. Wie machst du das eigentlich?',
+  31: 'Manchmal kommst du einfach kurz vorbei, streichst mir über den Arm oder gibst mir einen Kuss auf die Stirn – und sofort fällt der ganze Tag von mir ab. Das kannst nur du.',
+  47: 'Dir kann ich auch die Gedanken erzählen, die ich sonst eher für mich behalte. Bei dir muss ich nichts erklären, nichts schönreden und nichts verstecken.',
+  49: 'Ich habe früher nie verstanden, was Leute mit „angekommen sein“ meinen. Seit dir weiß ich es: Es ist kein Ort. Es ist, wenn du die Tür aufmachst und sagst: „Da bist du ja.“',
+  58: 'Ich finde es so schön, wenn aus einem ganz normalen Gespräch plötzlich eine ganze Stunde wird, weil wir von einem Thema zum nächsten springen. Mit dir wird mir selbst die Zeit zu kurz.',
+  60: 'Wenn bei mir mal wieder tausend Tabs im Kopf offen sind, bist du die Einzige, die nicht noch einen aufmacht, sondern ruhig sagt: „Komm, eins nach dem anderen.“ Und dann geht’s wieder.',
+  63: 'Bei dir muss ich nichts leisten und nicht ständig gut drauf sein. Ich darf auch mal müde, albern oder komplett still sein – und fühle mich trotzdem genauso geliebt.',
+  89: 'Es fühlt sich einfach gut an, wie selbstverständlich wir zusammengehören. Kein großes Aufheben, keine großen Sprüche – einfach wir zwei.',
+  97: 'Ich brauche keinen Kompass und kein Navi, solange du neben mir sitzt und sagst: „Da lang.“ Mit dir verfahre ich mich sogar gerne.',
+  103: 'Ich wünsche mir noch unzählige ganz normale Tage mit dir: irgendwo hinfahren, zusammen kochen, abends was schauen und zwischendurch über völligen Unsinn reden.',
+  121: 'Morgens dein verschlafenes „Morgen“, abends dein „Schlaf gut, mein Schatz“ – dazwischen kann der Tag sein, wie er will, Anfang und Ende stimmen einfach.',
+  133: 'Mein liebster Platz ist kein Urlaubsort und kein Restaurant. Es ist einfach direkt neben dir – egal ob im Auto, daheim oder auf irgendeiner Bank, auf der wir eigentlich nur kurz Pause machen wollten.',
+  148: 'Wenn ich mal wieder mit einem neuen Projekt, einer Idee oder irgendeiner Bastelei um die Ecke komme, steckt dahinter meistens nur ein Gedanke: Ich will dir eine Freude machen. Auch wenn es manchmal etwas ausartet.',
+  166: 'Das schönste Abenteuer meines Lebens war kein Urlaub und keine Reise. Es war der Moment, in dem aus „wir beide“ irgendwann „für immer wir beide“ wurde.',
+  175: 'Zuhause ist für mich, wenn ich deine Schlüssel in der Tür höre, du reinkommst, deine Jacke aufhängst und als Erstes nach mir rufst. Dann ist die Welt wieder so, wie sie sein soll.',
+  214: 'Wenn ich unsere Geschichte irgendwann mal erzähle, fange ich nicht mit den großen Momenten an. Sondern mit den kleinen – mit uns auf der Couch, dummen Sprüchen und diesem Gefühl, dass es genau so passt.',
+  250: 'Du bist nicht nur meine Frau. Du bist die Person, der ich als Erstes alles erzählen will – egal ob gut, banal oder komplett scheiße. Vor allen anderen. Immer.',
+  256: 'Wenn draußen alles laut ist – Termine, Nachrichten, Stress –, dann reicht es, wenn du dich abends kurz an mich lehnst. Mehr Ruhe brauche ich nicht.',
+  295: 'Vier Wände kann jeder haben. Ein richtiges Zuhause entsteht erst, wenn jemand auf einen wartet, einen zum Schmunzeln bringt und abends fragt: „Und, wie war dein Tag?“ Bei mir bist das du.',
+  346: 'Noch 19 Tage, dann hast du alle 365 gelesen. Und ich denke mir jetzt schon: Eigentlich müsste ich direkt wieder von vorne anfangen, weil mir schon wieder neue Gründe einfallen.'
 };
 
 let modifiedCount = 0;

@@ -3,14 +3,14 @@
     "id": 1,
     "date": "2026-12-24",
     "category": "Erinnerungen & Momente",
-    "text": "An deiner Seite bin ich so glücklich, wie ich es mir früher nie hätte vorstellen können.",
+    "text": "Frohe Weihnachten, mein Hase. Das hier ist kein normales Geschenk: Ab heute bekommst du 365 Tage lang jeden Tag einen Grund, warum ich dich liebe. Und ehrlich? 365 reichen dafür nicht mal ansatzweise.",
     "styleVariant": "sparkle"
   },
   {
     "id": 2,
     "date": "2026-12-25",
     "category": "Humor & Lachen",
-    "text": "Dein Lachen ist mein liebster Klang auf der ganzen Welt – selbst an grauen Tagen bringst du mich damit sofort zum Lächeln.",
+    "text": "Erster Weihnachtstag mit dir, und ich weiß jetzt schon: Egal, was gestern unterm Baum lag – das Beste an Weihnachten sitzt gerade neben mir.",
     "styleVariant": "sparkle"
   },
   {
@@ -45,7 +45,7 @@
     "id": 7,
     "date": "2026-12-30",
     "category": "Liebe & Wertschätzung",
-    "text": "Dein Lachen wärmt mich selbst an den kältesten Tagen.",
+    "text": "Ich liebe diese Tage zwischen den Jahren, an denen eigentlich gar nichts ansteht und ich trotzdem denke: Genau so will ich meine Zeit verbringen. Einfach nur mit dir.",
     "styleVariant": "sparkle"
   },
   {
@@ -94,7 +94,7 @@
     "id": 14,
     "date": "2027-01-06",
     "category": "Dankbarkeit & Glück",
-    "text": "Danke, dass du mir gezeigt hast, was echte, bedingungslose Liebe wirklich bedeutet.",
+    "text": "Bei dir muss ich nie überlegen, wie ich gerade wirken sollte. Ich darf einfach Dennis sein – mit meinen verrückten Einfällen, meinen Launen und allem, was dazugehört. Danke, dass du genau diesen Menschen liebst.",
     "styleVariant": "sparkle"
   },
   {
@@ -115,7 +115,7 @@
     "id": 17,
     "date": "2027-01-09",
     "category": "Zukunft & Träume",
-    "text": "Du hast das besondere Talent, aus einem ganz gewöhnlichen Tag ein kleines Fest zu machen.",
+    "text": "Du schaffst es, aus einem ganz normalen Abend mit Decke, einer Cola light oder kaltem Kaffee und irgendeiner Serie im Hintergrund die entspanntesten Stunden der Woche zu machen. Wie machst du das eigentlich?",
     "styleVariant": "sparkle"
   },
   {
@@ -185,7 +185,7 @@
     "id": 27,
     "date": "2027-01-19",
     "category": "Dankbarkeit & Glück",
-    "text": "Deine Liebe gibt mir jeden Tag aufs Neue Kraft, Zuversicht und ein Lächeln.",
+    "text": "Es bedeutet mir so viel, dass ich dir von jeder neuen Idee erzählen kann, selbst wenn ich noch keinen Plan habe, ob sie überhaupt klappt. Du hörst zu, denkst mit und lässt mich einfach mal spinnen.",
     "styleVariant": "romantic"
   },
   {
@@ -213,7 +213,7 @@
     "id": 31,
     "date": "2027-01-23",
     "category": "Liebe & Wertschätzung",
-    "text": "Deine Zärtlichkeit ist das kostbarste Geschenk in meinem Alltag.",
+    "text": "Manchmal kommst du einfach kurz vorbei, streichst mir über den Arm oder gibst mir einen Kuss auf die Stirn – und sofort fällt der ganze Tag von mir ab. Das kannst nur du.",
     "styleVariant": "romantic"
   },
   {
@@ -325,7 +325,7 @@
     "id": 47,
     "date": "2027-02-08",
     "category": "Zukunft & Träume",
-    "text": "Deine Liebe schützt mich vor allen Sorgen und macht mein Herz leicht.",
+    "text": "Dir kann ich auch die Gedanken erzählen, die ich sonst eher für mich behalte. Bei dir muss ich nichts erklären, nichts schönreden und nichts verstecken.",
     "styleVariant": "romantic"
   },
   {
@@ -339,7 +339,7 @@
     "id": 49,
     "date": "2027-02-10",
     "category": "Liebe & Wertschätzung",
-    "text": "Du bist das Puzzleteil, das in meinem Leben gefehlt hat.",
+    "text": "Ich habe früher nie verstanden, was Leute mit „angekommen sein“ meinen. Seit dir weiß ich es: Es ist kein Ort. Es ist, wenn du die Tür aufmachst und sagst: „Da bist du ja.“",
     "styleVariant": "romantic"
   },
   {
@@ -402,7 +402,7 @@
     "id": 58,
     "date": "2027-02-19",
     "category": "Humor & Lachen",
-    "text": "Deine Herzensgüte macht die Welt zu einem schöneren Ort.",
+    "text": "Ich finde es so schön, wenn aus einem ganz normalen Gespräch plötzlich eine ganze Stunde wird, weil wir von einem Thema zum nächsten springen. Mit dir wird mir selbst die Zeit zu kurz.",
     "styleVariant": "romantic"
   },
   {
@@ -416,7 +416,7 @@
     "id": 60,
     "date": "2027-02-21",
     "category": "Dankbarkeit & Glück",
-    "text": "Du bist mein Anker, mein Glück und meine große Liebe auf Lebenszeit.",
+    "text": "Wenn bei mir mal wieder tausend Tabs im Kopf offen sind, bist du die Einzige, die nicht noch einen aufmacht, sondern ruhig sagt: „Komm, eins nach dem anderen.“ Und dann geht’s wieder.",
     "styleVariant": "romantic"
   },
   {
@@ -437,7 +437,7 @@
     "id": 63,
     "date": "2027-02-24",
     "category": "Erinnerungen & Momente",
-    "text": "Jeder Moment mit dir fühlt sich an, als wäre er genau richtig.",
+    "text": "Bei dir muss ich nichts leisten und nicht ständig gut drauf sein. Ich darf auch mal müde, albern oder komplett still sein – und fühle mich trotzdem genauso geliebt.",
     "styleVariant": "romantic"
   },
   {
@@ -563,7 +563,7 @@
     "id": 81,
     "date": "2027-03-14",
     "category": "Alltag & Geborgenheit",
-    "text": "Mit deiner Herzlichkeit bringst du so viel Farbe und Wärme in unser Leben.",
+    "text": "Ich mag unsere kleinen Eigenheiten als Paar – Dinge, die für andere völlig unspektakulär sind, bei denen wir beide aber sofort wissen, was gemeint ist. Das ist unsere eigene kleine Welt.",
     "styleVariant": "romantic"
   },
   {
@@ -619,7 +619,7 @@
     "id": 89,
     "date": "2027-03-22",
     "category": "Humor & Lachen",
-    "text": "An deiner Seite tanke ich jedes Mal neue Kraft – deine Wärme ist mein sicherer Hafen.",
+    "text": "Es fühlt sich einfach gut an, wie selbstverständlich wir zusammengehören. Kein großes Aufheben, keine großen Sprüche – einfach wir zwei.",
     "styleVariant": "romantic"
   },
   {
@@ -675,7 +675,7 @@
     "id": 97,
     "date": "2027-03-30",
     "category": "Zukunft & Träume",
-    "text": "Deine Liebe ist mein Kompass – sie zeigt mir immer den richtigen Weg.",
+    "text": "Ich brauche keinen Kompass und kein Navi, solange du neben mir sitzt und sagst: „Da lang.“ Mit dir verfahre ich mich sogar gerne.",
     "styleVariant": "romantic"
   },
   {
@@ -717,7 +717,7 @@
     "id": 103,
     "date": "2027-04-05",
     "category": "Liebe & Wertschätzung",
-    "text": "Für dich und unser gemeinsames Glück würde ich durch jedes Feuer gehen.",
+    "text": "Ich wünsche mir noch unzählige ganz normale Tage mit dir: irgendwo hinfahren, zusammen kochen, abends was schauen und zwischendurch über völligen Unsinn reden.",
     "styleVariant": "romantic"
   },
   {
@@ -843,7 +843,7 @@
     "id": 121,
     "date": "2027-04-23",
     "category": "Alltag & Geborgenheit",
-    "text": "Du bist mein Morgengruß, mein Abendlied und alles dazwischen.",
+    "text": "Morgens dein verschlafenes „Morgen“, abends dein „Schlaf gut, mein Schatz“ – dazwischen kann der Tag sein, wie er will, Anfang und Ende stimmen einfach.",
     "styleVariant": "romantic"
   },
   {
@@ -927,7 +927,7 @@
     "id": 133,
     "date": "2027-05-05",
     "category": "Liebe & Wertschätzung",
-    "text": "Wo immer du bist, ist mein absoluter Lieblingsort.",
+    "text": "Mein liebster Platz ist kein Urlaubsort und kein Restaurant. Es ist einfach direkt neben dir – egal ob im Auto, daheim oder auf irgendeiner Bank, auf der wir eigentlich nur kurz Pause machen wollten.",
     "styleVariant": "romantic"
   },
   {
@@ -1032,7 +1032,7 @@
     "id": 148,
     "date": "2027-05-20",
     "category": "Dankbarkeit & Glück",
-    "text": "Du bist mein Glückslos, mein Jackpot und mein großer Hauptgewinn im Leben.",
+    "text": "Wenn ich mal wieder mit einem neuen Projekt, einer Idee oder irgendeiner Bastelei um die Ecke komme, steckt dahinter meistens nur ein Gedanke: Ich will dir eine Freude machen. Auch wenn es manchmal etwas ausartet.",
     "styleVariant": "romantic"
   },
   {
@@ -1158,7 +1158,7 @@
     "id": 166,
     "date": "2027-06-07",
     "category": "Zukunft & Träume",
-    "text": "Du bist mein allerschönstes Abenteuer – und es hat gerade erst begonnen.",
+    "text": "Das schönste Abenteuer meines Lebens war kein Urlaub und keine Reise. Es war der Moment, in dem aus „wir beide“ irgendwann „für immer wir beide“ wurde.",
     "styleVariant": "romantic"
   },
   {
@@ -1221,7 +1221,7 @@
     "id": 175,
     "date": "2027-06-16",
     "category": "Alltag & Geborgenheit",
-    "text": "Du bist mein Zuhause und der friedlichste Hafen, den ich mir vorstellen kann.",
+    "text": "Zuhause ist für mich, wenn ich deine Schlüssel in der Tür höre, du reinkommst, deine Jacke aufhängst und als Erstes nach mir rufst. Dann ist die Welt wieder so, wie sie sein soll.",
     "styleVariant": "romantic"
   },
   {
@@ -1494,7 +1494,7 @@
     "id": 214,
     "date": "2027-07-25",
     "category": "Humor & Lachen",
-    "text": "Jede Zeile unserer gemeinsamen Geschichte ist pures Glück für mich.",
+    "text": "Wenn ich unsere Geschichte irgendwann mal erzähle, fange ich nicht mit den großen Momenten an. Sondern mit den kleinen – mit uns auf der Couch, dummen Sprüchen und diesem Gefühl, dass es genau so passt.",
     "styleVariant": "romantic"
   },
   {
@@ -1550,7 +1550,7 @@
     "id": 222,
     "date": "2027-08-02",
     "category": "Dankbarkeit & Glück",
-    "text": "Dein Lächeln ist und bleibt mein allerliebster Anblick auf der Welt.",
+    "text": "Ich könnte dein Lächeln unter tausend anderen erkennen. Und es gibt keinen einzigen Tag, an dem ich es nicht sehen will.",
     "styleVariant": "romantic"
   },
   {
@@ -1746,7 +1746,7 @@
     "id": 250,
     "date": "2027-08-30",
     "category": "Zukunft & Träume",
-    "text": "Du bist mein Ein und Alles – heute, morgen und für immer.",
+    "text": "Du bist nicht nur meine Frau. Du bist die Person, der ich als Erstes alles erzählen will – egal ob gut, banal oder komplett scheiße. Vor allen anderen. Immer.",
     "styleVariant": "romantic"
   },
   {
@@ -1760,7 +1760,7 @@
     "id": 252,
     "date": "2027-09-01",
     "category": "Dankbarkeit & Glück",
-    "text": "Deine Liebe zieht sich wie ein roter Faden durch all meine Tage und gibt mir Halt.",
+    "text": "Manchmal schaue ich dich einfach kurz an, wenn du es gar nicht merkst, und denke: Wie habe ich das eigentlich verdient? Und dann lächelst du, als hättest du es doch gemerkt.",
     "styleVariant": "romantic"
   },
   {
@@ -1788,7 +1788,7 @@
     "id": 256,
     "date": "2027-09-05",
     "category": "Humor & Lachen",
-    "text": "Inmitten des Alltagsgewusels bist du meine Oase der Ruhe.",
+    "text": "Wenn draußen alles laut ist – Termine, Nachrichten, Stress –, dann reicht es, wenn du dich abends kurz an mich lehnst. Mehr Ruhe brauche ich nicht.",
     "styleVariant": "romantic"
   },
   {
@@ -2061,7 +2061,7 @@
     "id": 295,
     "date": "2027-10-14",
     "category": "Alltag & Geborgenheit",
-    "text": "Mein echtes Zuhause sind keine vier Wände – es ist der Platz in deinen Armen.",
+    "text": "Vier Wände kann jeder haben. Ein richtiges Zuhause entsteht erst, wenn jemand auf einen wartet, einen zum Schmunzeln bringt und abends fragt: „Und, wie war dein Tag?“ Bei mir bist das du.",
     "styleVariant": "romantic"
   },
   {
@@ -2271,7 +2271,7 @@
     "id": 325,
     "date": "2027-11-13",
     "category": "Zukunft & Träume",
-    "text": "Seit wir zusammen sind, ist das Leben so viel reicher, bunter und lebendiger.",
+    "text": "Seit du da bist, sind selbst die nervigen Pflichten halb so schlimm. Wäsche, Aufräumen, Papierkram – mit dir wird da irgendwie immer ein Gespräch oder ein neuer Insider draus.",
     "styleVariant": "romantic"
   },
   {
@@ -2418,7 +2418,7 @@
     "id": 346,
     "date": "2027-12-04",
     "category": "Humor & Lachen",
-    "text": "Mit dir ist mein Leben einfach so viel schöner, leichter und voller Liebe.",
+    "text": "Noch 19 Tage, dann hast du alle 365 gelesen. Und ich denke mir jetzt schon: Eigentlich müsste ich direkt wieder von vorne anfangen, weil mir schon wieder neue Gründe einfallen.",
     "styleVariant": "romantic"
   },
   {
@@ -2488,7 +2488,7 @@
     "id": 356,
     "date": "2027-12-14",
     "category": "Zukunft & Träume",
-    "text": "Deine Arme sind das Zuhause, in dem ich für immer bleiben möchte.",
+    "text": "Kurz vor dem Ende dieses Jahres will ich einfach mal Danke sagen – für all die selbstverständlichen Dinge, die du jeden Tag tust, und dafür, dass wir dieses Jahr so echt zusammen erlebt haben.",
     "styleVariant": "romantic"
   },
   {
