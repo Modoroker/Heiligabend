@@ -121,7 +121,7 @@ async function runSuiteForEngine(engineName, browserType, baseUrl) {
     // =========================================================================
     console.log('\n1️⃣ Live-Zeitübergang & Internationale Zeitzonen (runFor)...');
 
-    // 1a. Berlin Zeitzone Heiligabend: 20:59:55 -> 21:00:03 CET (runFor)
+    // 1a. Berlin Zeitzone Heiligabend: 18:59:55 -> 19:00:03 CET (runFor)
     const clockContext = await browser.newContext({
       viewport: { width: 390, height: 844 },
       hasTouch: true,
@@ -132,12 +132,12 @@ async function runSuiteForEngine(engineName, browserType, baseUrl) {
     const clockPage = await clockContext.newPage();
 
     try {
-      await clockPage.clock.install({ time: new Date('2026-12-24T20:59:55+01:00') });
+      await clockPage.clock.install({ time: new Date('2026-12-24T18:59:55+01:00') });
       await clockPage.goto(baseUrl, { waitUntil: 'domcontentloaded' });
       await clockPage.waitForSelector('img[alt="Königliches Herzschloss"]', { timeout: 10000 });
 
       const lockBefore = await clockPage.locator('img[alt="Königliches Herzschloss"]').isVisible();
-      assert(lockBefore, 'Um 20:59:55 ist Tag 1 mit dem Herzschloss versiegelt');
+      assert(lockBefore, 'Um 18:59:55 ist Tag 1 mit dem Herzschloss versiegelt');
 
       // Uhr mit runFor(8000) voranschreiten (feuert alle Zwischen-Intervalle & Timeouts)
       await clockPage.clock.runFor(8000);
@@ -145,9 +145,9 @@ async function runSuiteForEngine(engineName, browserType, baseUrl) {
 
       const lockAfter = await clockPage.locator('img[alt="Königliches Herzschloss"]').isVisible();
       const sealVisible = await clockPage.locator('img[alt="Königliches Liebes-Siegel"]').isVisible();
-      assert(!lockAfter, 'Herzschloss verschwindet um 21:00:00 live');
-      assert(sealVisible, 'Lacksiegel erscheint um 21:00:00 live ohne Reload');
-      logPass('Echte UI-Bedienung', 'Live-Übergang Heiligabend (20:59:55 -> 21:00:03 via runFor) öffnet Tag 1 ohne Reload');
+      assert(!lockAfter, 'Herzschloss verschwindet um 19:00:00 live');
+      assert(sealVisible, 'Lacksiegel erscheint um 19:00:00 live ohne Reload');
+      logPass('Echte UI-Bedienung', 'Live-Übergang Heiligabend (18:59:55 -> 19:00:03 via runFor) öffnet Tag 1 ohne Reload');
 
       // 1b. Mitternachtswechsel (24.12. 23:59:55 -> 25.12. 00:00:03) im Kalender
       await clockPage.clock.setSystemTime(new Date('2026-12-24T23:59:55+01:00'));
@@ -186,7 +186,7 @@ async function runSuiteForEngine(engineName, browserType, baseUrl) {
     });
     const cdPage = await cdContext.newPage();
     try {
-      await cdPage.clock.install({ time: new Date('2026-12-23T19:58:58.500+01:00') });
+      await cdPage.clock.install({ time: new Date('2026-12-23T17:58:58.500+01:00') });
       await cdPage.goto(baseUrl, { waitUntil: 'load' });
       await cdPage.waitForSelector('img[alt="Königliches Herzschloss"]', { timeout: 10000 });
       await cdPage.waitForSelector('.text-\\[10px\\].tracking-widest', { timeout: 10000 });
@@ -203,8 +203,8 @@ async function runSuiteForEngine(engineName, browserType, baseUrl) {
 
     // 1e. Internationale Zeitzonen (Los Angeles & Tokio) mit englischem Browser
     for (const remote of [
-      { tz: 'America/Los_Angeles', timeStr: '2026-12-24T12:00:05-08:00', label: 'Los Angeles (UTC-8)' },
-      { tz: 'Asia/Tokyo', timeStr: '2026-12-25T05:00:05+09:00', label: 'Tokio (UTC+9)' }
+      { tz: 'America/Los_Angeles', timeStr: '2026-12-24T10:00:05-08:00', label: 'Los Angeles (UTC-8)' },
+      { tz: 'Asia/Tokyo', timeStr: '2026-12-25T03:00:05+09:00', label: 'Tokio (UTC+9)' }
     ]) {
       const remoteCtx = await browser.newContext({
         viewport: { width: 390, height: 844 },
@@ -217,9 +217,9 @@ async function runSuiteForEngine(engineName, browserType, baseUrl) {
         await remotePage.clock.install({ time: new Date(remote.timeStr) });
         await remotePage.goto(baseUrl, { waitUntil: 'load' });
 
-        // Um 21:00:05 Berliner Zeit (= 12:00:05 LA, 05:00:05 Tokio) muss Tag 1 entsperrt sein!
+        // Um 19:00:05 Berliner Zeit (= 10:00:05 LA, 03:00:05 Tokio) muss Tag 1 entsperrt sein!
         const seal = await remotePage.waitForSelector('img[alt="Königliches Liebes-Siegel"]', { timeout: 5000 }).catch(() => null);
-        assert(seal, `In ${remote.label} öffnet Tag 1 exakt nach Berliner Zeit (21:00 CET)`);
+        assert(seal, `In ${remote.label} öffnet Tag 1 exakt nach Berliner Zeit (19:00 CET)`);
 
         // Texte müssen trotz en-US Locale immer auf Deutsch bleiben
         const headerText = await remotePage.locator('header h1').innerText();

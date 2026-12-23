@@ -43,7 +43,7 @@
 
 - **Überschrift (Heiligabend):** `Heiligabend – noch versiegelt`
 - **Überschrift (reguläre Tage):** `Tag {id} – noch versiegelt`
-- **Hinweistext (Heiligabend):** `Noch etwas Geduld bis zur Bescherung! Die erste Botschaft öffnet sich um 21:00 Uhr.`
+- **Hinweistext (Heiligabend):** `Noch etwas Geduld bis zur Bescherung! Die erste Botschaft öffnet sich um 19:00 Uhr.`
 - **Hinweistext (reguläre Tage):** `Noch ein bisschen Geduld – diese Botschaft öffnet sich am {Datum} um 00:00 Uhr.`
 - **Countdown-Labels (Singular/Plural):**
   - `1 Tag` vs. `{n} Tage`
