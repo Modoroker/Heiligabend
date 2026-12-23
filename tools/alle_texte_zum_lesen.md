@@ -1,7 +1,7 @@
 # Alle Texte der PWA „365 Gründe, warum ich dich liebe ❤️“ zum Gegenlesen
 
 > **Zweck dieser Datei:**
-> Diese Datei enthält lückenlos jeden einzelnen Text, den Nina in der App je sehen oder hören kann – von den Meta-Tags über sämtliche UI-Schaltflächen, Tooltips, Dialoge und Bonus-Briefe bis hin zu allen 365 Tages-Botschaften (aufgeteilt in 4 handliche 90-Tage-Abschnitte zum gemütlichen Probelesen).
+> Diese Datei enthält lückenlos jeden einzelnen Text, den Nina in der App je sehen oder hören kann – von den Meta-Tags über sämtliche UI-Schaltflächen, Tooltips, Dialoge und Bonus-Briefe bis hin zu allen 365 Tages-Botschaften (aufgeteilt in vier übersichtliche Abschnitte zum gemütlichen Probelesen).
 
 ---
 
@@ -215,13 +215,13 @@
 | **Tag 13** | 2027-01-05 | Du machst aus mir keinen anderen Menschen, sondern halt einen entspannteren. Und das gefällt mir deutlich besser. |
 | **Tag 14** | 2027-01-06 | Bei dir muss ich nie überlegen, wie ich gerade wirken sollte. Ich darf einfach Dennis sein – mit meinen verrückten Einfällen, meinen Launen und allem, was dazugehört. Danke, dass du genau diesen Menschen liebst. |
 | **Tag 15** | 2027-01-07 | Wenn du nah bei mir bist, ist im Kopf einfach Ruhe. Mehr brauch ich oft gar nicht. |
-| **Tag 16** | 2027-01-08 | Jedes Mal, wenn du den Raum betrittst, spüre ich noch genau dieselben Schmetterlinge im Bauch wie am ersten Tag. |
+| **Tag 16** | 2027-01-08 | Auch nach all der Zeit schaffst du es noch, mich ganz schön durcheinanderzubringen. |
 | **Tag 17** | 2027-01-09 | Decke drüber, eine Cola light und „Hubert und Staller“ im Hintergrund – du neben mir auf der Couch, mehr brauch ich nicht. Das sind die entspanntesten Stunden der Woche. |
 | **Tag 18** | 2027-01-10 | An deinem Blick sehe ich meistens schon, ob du gerade Blödsinn im Kopf hast oder wirklich ernst guckst. |
-| **Tag 19** | 2027-01-11 | Du kannst dich so ehrlich und wunderschön über die kleinen Dinge im Leben freuen. |
+| **Tag 19** | 2027-01-11 | Du kannst dich über Kleinigkeiten freuen wie sonst keiner. Manchmal guck ich dir dabei einfach nur zu und muss grinsen. |
 | **Tag 20** | 2027-01-12 | Wenn jemand aus unserem Umfeld Hilfe braucht, überlegst du keine zwei Sekunden. Du bist da – und genau das mag ich so an dir. |
 | **Tag 21** | 2027-01-13 | Selbst nach einem miesen Tag reicht es, dich kurz zu sehen – und die ganze Anspannung ist weg, mein Hase. |
-| **Tag 22** | 2027-01-14 | Ich bin unendlich stolz darauf, an deiner Seite durchs Leben zu gehen und dich meine Frau nennen zu dürfen. |
+| **Tag 22** | 2027-01-14 | Ich bin froh, dass ich dich meine Frau nennen darf. Und das sag ich nicht nur so. |
 | **Tag 23** | 2027-01-15 | Mit dir an meiner Seite startet einfach jeder Morgen doppelt so schön. |
 | **Tag 24** | 2027-01-16 | Ob wir irgendwo unterwegs sind oder daheim hocken: Solange du dabei bist, passt es für mich. |
 | **Tag 25** | 2027-01-17 | Ich liebe es, wie viele schöne Ideen du immer hast und wie besonders jeder Moment mit dir wird. |
@@ -234,16 +234,16 @@
 | **Tag 32** | 2027-01-24 | Wenn du top drauf bist und plötzlich aus dem Nichts irgendeinen Spruch raushaust, muss ich sofort mitgrinsen. |
 | **Tag 33** | 2027-01-25 | Du bist nicht nur meine Ehefrau, sondern auch meine allerbeste Freundin. |
 | **Tag 34** | 2027-01-26 | Ich freue mich schon jetzt darauf, gemeinsam mit dir alt und schrumpelig zu werden. |
-| **Tag 35** | 2027-01-27 | Danke für dein tiefes Vertrauen, dein Verständnis und deine unendliche Geduld. |
+| **Tag 35** | 2027-01-27 | Danke, dass du Geduld mit mir hast, auch wenn ich mal wieder nicht der Einfachste bin. Das ist nicht selbstverständlich. |
 | **Tag 36** | 2027-01-28 | Ich liebe es, abends neben dir einzuschlafen und morgens dein Gesicht als Erstes zu sehen. |
 | **Tag 37** | 2027-01-29 | Du lässt die Leute um dich herum nie hängen, wenn es drauf ankommt. Das fällt mir oft auf. |
 | **Tag 38** | 2027-01-30 | Mit dir wird selbst das Einkaufen im Supermarkt zu einem kleinen gemeinsamen Erlebnis. |
 | **Tag 39** | 2027-01-31 | Manchmal reicht es schon, mich kurz bei dir einzuhaken oder dich festzuhalten – und der ganze Tag ist nur noch halb so wild. |
 | **Tag 40** | 2027-02-01 | Ich liebe deinen Humor und wie du selbst schwierige Momente mit einem Lächeln leichter machst. |
-| **Tag 41** | 2027-02-02 | Alles Liebe zum Geburtstag, mein Schatz – heute feiern wir den wunderbarsten Menschen in meinem Leben, und ich bin unendlich dankbar für jedes Jahr an deiner Seite. |
+| **Tag 41** | 2027-02-02 | Alles Liebe zum Geburtstag, mein Hase. Den Rest hab ich dir in deinem Brief geschrieben – hier nur kurz: Schön, dass es dich gibt. |
 | **Tag 42** | 2027-02-03 | Einen Tag nach deinem Geburtstag bin ich immer noch froh, dass es ausgerechnet uns zwei erwischt hat. |
 | **Tag 43** | 2027-02-04 | Mit dir an meiner Seite freue ich mich auf jede einzelne Jahreszeit, weil wir alles zusammen erleben. |
-| **Tag 44** | 2027-02-05 | Du hast meine Welt verändert und mit so viel Liebe und Lachen erfüllt. |
+| **Tag 44** | 2027-02-05 | Seit du da bist, lach ich deutlich mehr als früher. Das allein sagt schon viel. |
 | **Tag 45** | 2027-02-06 | Mit dir ist mein Leben halt einfach besser. Klingt simpel, ist aber so. |
 | **Tag 46** | 2027-02-07 | Ich liebe die ruhigen Sonntage mit dir im Bett, ohne Uhrzeit und ohne Hektik. |
 | **Tag 47** | 2027-02-08 | Dir kann ich auch die Gedanken erzählen, die ich sonst eher für mich behalte. Bei dir muss ich nichts erklären, nichts schönreden und nichts verstecken. |
@@ -252,7 +252,7 @@
 | **Tag 50** | 2027-02-11 | Mir gefällt, dass du mir immer die Wahrheit sagst – auch dann, wenn ich sie im ersten Moment gar nicht hören will. |
 | **Tag 51** | 2027-02-12 | Ich liebe deine kleinen Gesten im Alltag, die mir zeigen, wie sehr du mich liebst. |
 | **Tag 52** | 2027-02-13 | Vor den nächsten Jahren hab ich echt keine Angst, weil ich weiß, mit wem ich sie erlebe, mein Hase. |
-| **Tag 53** | 2027-02-14 | Alles Liebe zum Valentinstag, meine große Liebe – eigentlich bräuchte es diesen Tag gar nicht, weil ich dir am liebsten jeden Tag zeigen will, wie viel du mir bedeutest. |
+| **Tag 53** | 2027-02-14 | Valentinstag halt. Ich brauch den Tag nicht, um dich zu lieben – aber ich nehm ihn gern als Ausrede, es dir heute noch mal zu sagen. |
 | **Tag 54** | 2027-02-15 | In deiner Nähe kann ich endlich mal abschalten, statt schon zehn Sachen im Kopf weiterzuplanen. |
 | **Tag 55** | 2027-02-16 | Danke für deine Unterstützung bei all meinen Ideen und Träumen. |
 | **Tag 56** | 2027-02-17 | Ich liebe unser gemeinsames Lachen, wenn etwas völlig schiefgeht. |
@@ -267,8 +267,8 @@
 | **Tag 65** | 2027-02-26 | Du bringst mich zum Lachen, selbst wenn ich eigentlich gar nicht lachen will. |
 | **Tag 66** | 2027-02-27 | Selbst wenn es mal ungemütlich wird, kippst du nicht gleich um, sondern bleibst ruhig und ziehst dein Ding durch. Respekt davor, mein Hase. |
 | **Tag 67** | 2027-02-28 | Abends die Tür hinter uns zuzumachen, den ganzen Tag draußen zu lassen und nichts mehr zu müssen – genau das mag ich an uns. |
-| **Tag 68** | 2027-03-01 | Bei dir muss ich weder den Starken spielen noch irgendwas schönreden. Was auf den Tisch muss, kommt auf den Tisch. |
-| **Tag 69** | 2027-03-02 | Dein Duft ist für mich wie ein Gefühl von Zuhause, egal, wo ich gerade bin. |
+| **Tag 68** | 2027-03-01 | Bei dir muss ich nicht lange überlegen, ob ich etwas ansprechen kann. Ich kann dir alles sagen. |
+| **Tag 69** | 2027-03-02 | Manchmal riech ich dich schon, bevor ich dich sehe. Klingt komisch, aber dann weiß ich sofort: Du bist daheim. |
 | **Tag 70** | 2027-03-03 | Wenn andere abwinken, weil es unbequem wird, bleibst du dran und hörst trotzdem noch zu. |
 | **Tag 71** | 2027-03-04 | Ein kurzer Kuss von dir zwischendurch, ganz ohne Anlass – und mein Tag läuft sofort runder. |
 | **Tag 72** | 2027-03-05 | Morgens aufzuwachen und zu wissen, dass du da bist, macht jeden einzelnen Tag lebenswert. |
@@ -283,7 +283,7 @@
 | **Tag 81** | 2027-03-14 | Ich mag unsere kleinen Eigenheiten als Paar – Dinge, die für andere völlig unspektakulär sind, bei denen wir beide aber sofort wissen, was gemeint ist. Das ist unsere eigene kleine Welt. |
 | **Tag 82** | 2027-03-15 | Neben dir einzuschlafen und morgens neben dir aufzuwachen, ist mein liebstes Ritual. |
 | **Tag 83** | 2027-03-16 | Deine Neugier auf die Welt und wie du dich für Neues begeistern kannst, steckt mich immer wieder an. |
-| **Tag 84** | 2027-03-17 | Dir ist es nie egal, wie es anderen geht – und trotzdem übertreibst du es nicht mit großen Reden. |
+| **Tag 84** | 2027-03-17 | Du merkst schnell, wenn jemand dich braucht. Und meistens bist du dann einfach da. |
 | **Tag 85** | 2027-03-18 | Mit dir kann ich über alles reden – auch über die Dinge, die sonst niemand wissen darf. |
 | **Tag 86** | 2027-03-19 | Du bist mein Lieblingsmensch – und das wird sich niemals, niemals ändern. |
 | **Tag 87** | 2027-03-20 | Wenn du herzhaft lachst, geht mir das Herz auf – dein Lachen macht alles um dich herum leichter. |
@@ -301,7 +301,7 @@
 | **Tag 94** | 2027-03-27 | Sobald du mich morgens anlächelst, geht für mich sofort die Sonne auf. |
 | **Tag 95** | 2027-03-28 | Abends noch kurz raus an die frische Luft, nur wir zwei, ohne Uhr und ohne Plan – solche ruhigen Runden mag ich sehr. |
 | **Tag 96** | 2027-03-29 | Du gehst erst mal davon aus, dass Leute es gut meinen, statt direkt schwarz zu sehen. Das tut im Alltag gut. |
-| **Tag 97** | 2027-03-30 | Auch wenn wir uns mal komplett verfahren, wird mit dir nicht geflucht – kurz umdrehen, weiterfahren, fertig. |
+| **Tag 97** | 2027-03-30 | Selbst wenn wir uns mal verfahren, ist das mit dir kein Drama. Irgendwie kommen wir schon an. |
 | **Tag 98** | 2027-03-31 | Nur bei dir kann ich alle Masken fallen lassen und mich vollkommen sicher fühlen. |
 | **Tag 99** | 2027-04-01 | Jeder Ausflug mit dir wird zu einer Erinnerung, die ich für immer im Herzen trage. |
 | **Tag 100** | 2027-04-02 | Hundert Gründe stehen schon hier – und dabei sind es oft die kleinsten Alltagsmomente mit dir, die mich am glücklichsten machen. |
@@ -315,7 +315,7 @@
 | **Tag 108** | 2027-04-10 | Dass du so viel Verständnis für meine kleinen Macken hast, ist das größte Geschenk. |
 | **Tag 109** | 2027-04-11 | Du kannst mich immer noch nervös machen wie am Anfang. Und gleichzeitig bin ich bei dir am entspanntesten. Komische Mischung, aber ich mag sie. |
 | **Tag 110** | 2027-04-12 | Du kannst dich über Sachen freuen, an denen andere achtlos vorbeigehen. Das steckt mich öfter an, als du denkst. |
-| **Tag 111** | 2027-04-13 | Wie viel Energie und Lebensfreude du ausstrahlst, steckt mich jeden Tag an. |
+| **Tag 111** | 2027-04-13 | Wenn du gute Laune hast, zieht das einfach mit. Da kann ich vorher noch so mies drauf gewesen sein. |
 | **Tag 112** | 2027-04-14 | Manchmal ist die beste Pause des Tages gar keine Pause allein, sondern fünf Minuten neben dir. |
 | **Tag 113** | 2027-04-15 | Selbst wenn wir „Hubert und Staller“ schon halb mitsprechen können, schau ich es mit dir trotzdem gern noch mal, mein Hase. |
 | **Tag 114** | 2027-04-16 | Du findest oft genau den einen Satz, den ich gerade hören musste – ohne lang drumrumzureden. |
@@ -323,8 +323,8 @@
 | **Tag 116** | 2027-04-18 | Ein kleiner, liebevoller Blick von dir quer durch den Raum reicht aus, um mein Herz hüpfen zu lassen. |
 | **Tag 117** | 2027-04-19 | In deiner Nähe fühlt sich selbst ein grauer Regentag warm und sonnig an. |
 | **Tag 118** | 2027-04-20 | Wenn mal richtig Mist passiert, müssen wir das nicht allein durchstehen. Zu zweit kriegt man vieles eher geregelt. |
-| **Tag 119** | 2027-04-21 | Man sieht bei uns daheim sofort, dass nicht ich allein das Sagen hatte – und zum Glück ist das so. |
-| **Tag 120** | 2027-04-22 | Klug im Kopf, ehrlich im Ton und dazu noch du – genau mit dir will ich alt werden. |
+| **Tag 119** | 2027-04-21 | Du hast einfach den besseren Blick dafür, wie unser Zuhause aussehen soll. Das geb ich neidlos zu. |
+| **Tag 120** | 2027-04-22 | Ich mag, dass du ehrlich sagst, was du denkst. Auch wenn ich es manchmal erst mal verdauen muss. |
 | **Tag 121** | 2027-04-23 | Morgens dein verschlafenes „Morgen“, abends dein „Schlaf gut, mein Schatz“ – dazwischen kann der Tag sein, wie er will, Anfang und Ende stimmen einfach. |
 | **Tag 122** | 2027-04-24 | Wenn dir jemand wichtig ist, merkst du dir selbst die kleinsten Sachen und fragst nach. Das nehmen nicht viele so ernst wie du. |
 | **Tag 123** | 2027-04-25 | Deine Begeisterung für Dinge, die dir wichtig sind, steckt mich jedes Mal sofort an. |
@@ -340,7 +340,7 @@
 | **Tag 133** | 2027-05-05 | Mein liebster Platz ist kein Urlaubsort und kein Restaurant. Es ist einfach direkt neben dir – egal ob im Auto, daheim oder auf irgendeiner Bank, auf der wir eigentlich nur kurz Pause machen wollten. |
 | **Tag 134** | 2027-05-06 | Dass du dich über kleine, liebevolle Gesten so ehrlich freuen kannst, berührt mich jedes Mal. |
 | **Tag 135** | 2027-05-07 | Du gibst gerne ab und denkst selten nur an dich selbst – selbst bei Kleinigkeiten, die andere gar nicht merken würden. |
-| **Tag 136** | 2027-05-08 | Wenn ich noch mal von vorn wählen müsste, würde ich keinen Umweg auslassen, der bei dir endet. |
+| **Tag 136** | 2027-05-08 | Wenn ich noch mal von vorne anfangen müsste, würd ich alles genauso machen. Hauptsache, wir landen wieder zusammen. |
 | **Tag 137** | 2027-05-09 | Selbst wenn wir einfach nur nebeneinander sitzen und schweigen, fühlen wir uns vollkommen nah. |
 | **Tag 138** | 2027-05-10 | Du probierst Sachen aus, bei denen ich erst mal zögere – und ziehst mich damit oft genau richtig mit. |
 | **Tag 139** | 2027-05-11 | Zu wissen, dass ein neuer Tag mit dir vor mir liegt, ist der schönste Wecker der Welt. |
@@ -349,14 +349,14 @@
 | **Tag 142** | 2027-05-14 | Mit dir kann ich einfach ganz ich selbst sein, ohne mich jemals verstellen zu müssen. |
 | **Tag 143** | 2027-05-15 | Wenn wir zusammen Pläne für die Zukunft schmieden, spüre ich dieses wunderbare Kribbeln im Bauch. |
 | **Tag 144** | 2027-05-16 | Wenn irgendwas unfair läuft, sagst du deine Meinung – auch wenn es unbequem ist. Dafür mag ich dich nur noch mehr. |
-| **Tag 145** | 2027-05-17 | Dich glücklich zu sehen, ist das schönste Ziel, das ich mir für jeden Tag vornehmen kann. |
+| **Tag 145** | 2027-05-17 | Wenn du glücklich bist, freu ich mich einfach mit. So einfach ist das. |
 | **Tag 146** | 2027-05-18 | Dieses heimliche Lächeln, das du mir schenkst, wenn du glaubst, ich schaue gar nicht hin, verzaubert mich. |
 | **Tag 147** | 2027-05-19 | Sobald du da bist, ist die Stimmung im Raum irgendwie gleich eine andere. Im besten Sinn. |
 | **Tag 148** | 2027-05-20 | Wenn ich mal wieder mit einem neuen Projekt, einer Idee oder irgendeiner Bastelei um die Ecke komme, steckt dahinter meistens nur ein Gedanke: Ich will dir eine Freude machen. Auch wenn es manchmal etwas ausartet. |
 | **Tag 149** | 2027-05-21 | Als Team sind wir durch nichts zu erschüttern – gemeinsam packen wir einfach alles an. |
 | **Tag 150** | 2027-05-22 | Seit du an meiner Seite bist, hat sich mein ganzes Leben auf die allerschönste Weise verändert. |
 | **Tag 151** | 2027-05-23 | Wenn deine Hand ganz unbemerkt in meine gleitet und einfach bleibt, ist alles gut. |
-| **Tag 152** | 2027-05-24 | Die wertvollsten Erinnerungen meines Lebens sind alle mit deinem Namen verknüpft. |
+| **Tag 152** | 2027-05-24 | Wenn ich an die schönsten Dinge der letzten Jahre denke, bist du eigentlich immer dabei. |
 | **Tag 153** | 2027-05-25 | Auf dich kann ich mich verlassen. Punkt. Das gibt mir mehr Sicherheit als alles andere. |
 | **Tag 154** | 2027-05-26 | Deine fröhliche, lebendige Art bringt an jedem Tag sofort gute Laune in unser Zuhause. |
 | **Tag 155** | 2027-05-27 | Selbst wenn du eigene Sorgen hast, denkst du noch an andere – du bist einfach unglaublich fürsorglich. |
@@ -374,7 +374,7 @@
 | **Tag 167** | 2027-06-08 | Früher war ich immer schon beim nächsten Plan. Mit dir genieß ich auch mal einfach den Moment, wo wir gerade sind. |
 | **Tag 168** | 2027-06-09 | Du spielst nie auf hart, und gerade deine ruhige Art hilft mir an den Tagen, an denen vieles echt nervt. |
 | **Tag 169** | 2027-06-10 | Allein wär mein Leben deutlich ruhiger, aber auch nur halb so gut. Schön, dass du da bist, mein Hase. |
-| **Tag 170** | 2027-06-11 | Oft reicht schon deine bloße Anwesenheit im Zimmer, damit ich mich wieder stark fühle. |
+| **Tag 170** | 2027-06-11 | Manchmal muss ich gar nichts von dir haben. Es reicht schon, wenn du einfach bei mir bist. |
 | **Tag 171** | 2027-06-12 | Wie du dich für deine Ideen begeistern kannst und andere mitreißt, fasziniert mich jeden Tag. |
 | **Tag 172** | 2027-06-13 | Und nein, ich hab mich noch lange nicht an dich gewöhnt – du kannst mich immer noch ziemlich aus dem Konzept bringen. |
 | **Tag 173** | 2027-06-14 | Unsere kleinen, ganz eigenen Rituale machen unsere Beziehung zu etwas Einzigartigem. |
@@ -390,7 +390,7 @@
 
 | Tag | Datum | Liebesbotschaft für Nina |
 | :---: | :--- | :--- |
-| **Tag 181** | 2027-06-22 | An deiner Seite möchte ich wachsen, lernen und gemeinsam jede Hürde meistern. |
+| **Tag 181** | 2027-06-22 | Ich will mit dir noch einiges schaffen. Nicht alles auf einmal, einfach zusammen eins nach dem anderen. |
 | **Tag 182** | 2027-06-23 | Ich brauche keine großen Reden von dir – ich merke im Alltag jeden Tag, dass du es ernst meinst. |
 | **Tag 183** | 2027-06-24 | Du siehst verdammt gut aus, klar – aber noch besser gefällt mir, wie du mit den Leuten umgehst. |
 | **Tag 184** | 2027-06-25 | Manchmal erwische ich mich mitten am Tag dabei, wie ich einfach lächle, weil mir einfällt, dass du meine Frau bist. |
@@ -417,7 +417,7 @@
 | **Tag 205** | 2027-07-16 | Mit dir möchte ich nicht nur die nächsten Jahre, sondern ein ganzes langes Leben teilen – bis wir irgendwann beide graue Haare haben. |
 | **Tag 206** | 2027-07-17 | Nach einem richtig chaotischen Tag reicht ein ruhiger Abend mit dir, um die Welt wieder geradezurücken. |
 | **Tag 207** | 2027-07-18 | Du lässt dir nicht so schnell reinreden, wenn du weißt, was dir wichtig ist. Finde ich stark. |
-| **Tag 208** | 2027-07-19 | Mit dir im Kopf schlafe ich ein, und mit dem Gedanken an dich beginnt mein Tag. |
+| **Tag 208** | 2027-07-19 | Oft bist du mein letzter Gedanke vorm Einschlafen – und morgens sowieso wieder der erste. |
 | **Tag 209** | 2027-07-20 | Danke für das Vertrauen und den Freiraum, den du mir lässt, während wir uns immer nah bleiben. |
 | **Tag 210** | 2027-07-21 | Mit deiner Fröhlichkeit machst du selbst aus einem grauen Regentag einen bunten Nachmittag. |
 | **Tag 211** | 2027-07-22 | Kein großes Geschwafel: Wenn ich es mir aussuchen könnte, würde ich mich jedes Mal wieder für dich entscheiden. |
@@ -453,7 +453,7 @@
 | **Tag 241** | 2027-08-21 | Ob wir was Großes vorhaben oder nur den Nachmittag vertrödeln – du bist meine liebste Gesellschaft. |
 | **Tag 242** | 2027-08-22 | Einmal kurz in deinen Arm, tief durchatmen – und der nervige Teil des Tages ist erst mal abgehakt. |
 | **Tag 243** | 2027-08-23 | Danke, dass du auf mich achtest, auch wenn ich selbst behaupte, dass ich das gar nicht brauche, mein Hase. |
-| **Tag 244** | 2027-08-24 | Ich bewundere, mit wie viel Herz, Wissen und Disziplin du für andere da bist – deine Augen leuchten immer, wenn du jemandem helfen kannst, und das liebe ich so an dir. |
+| **Tag 244** | 2027-08-24 | Ich mag es, wie viel Disziplin und Einsatz du zeigst, wenn du anderen helfen kannst – ohne dafür Applaus zu brauchen. |
 | **Tag 245** | 2027-08-25 | Unsere Gespräche bis spät in die Nacht gehören zu den Momenten, die ich für nichts auf der Welt eintauschen würde. |
 | **Tag 246** | 2027-08-26 | Mit deinem ganz eigenen Charme bringst du mich selbst im stressigsten Moment zum Lächeln. |
 | **Tag 247** | 2027-08-27 | Jeder Tag an deiner Seite vergeht viel zu schnell – ich will einfach jede Sekunde mit dir auskosten. |
@@ -468,7 +468,7 @@
 | **Tag 256** | 2027-09-05 | Wenn draußen alles laut ist – Termine, Nachrichten, Stress –, dann reicht es, wenn du dich abends kurz an mich lehnst. Mehr Ruhe brauche ich nicht. |
 | **Tag 257** | 2027-09-06 | Manchmal sagst du nur kurz beim Vorbeigehen was Liebes – und der Rest vom Tag fühlt sich sofort leichter an. |
 | **Tag 258** | 2027-09-07 | Du musst dich nicht verstellen und nicht aufbrezeln, um mich umzuhauen – so wie du bist, passt das komplett. |
-| **Tag 259** | 2027-09-08 | Auch nach all dieser Zeit bringst du mein Herz mit einem einzigen Blick zum Pochen. |
+| **Tag 259** | 2027-09-08 | Manchmal schaust du mich nur kurz an und ich muss grinsen. Du weißt wahrscheinlich gar nicht, was du damit anstellst. |
 | **Tag 260** | 2027-09-09 | Ein kurzes „Ich denk an dich“ von dir auf dem Handy reicht schon, um alles wieder leicht zu machen. |
 | **Tag 261** | 2027-09-10 | Du sagst klar, was du denkst, ohne ewig um den heißen Brei zu reden. Genau das macht Gespräche mit dir so angenehm. |
 | **Tag 262** | 2027-09-11 | Ob spontan losfahren oder den ganzen Tag daheim rumhängen – mit dir ist beides ein guter Plan. |
@@ -477,7 +477,7 @@
 | **Tag 265** | 2027-09-14 | Nach dem Urlaub freu ich mich genauso drauf, mit dir wieder daheim zu sein, wie aufs Wegfahren selbst. |
 | **Tag 266** | 2027-09-15 | Wenn mal etwas schiefgeht, schüttelst du es ab und lachst einfach drüber – diese Gelassenheit liebe ich. |
 | **Tag 267** | 2027-09-16 | Man merkt, dass uns beiden das hier nicht egal ist. Wir nehmen uns nicht für selbstverständlich. |
-| **Tag 268** | 2027-09-17 | Dass dein Wort felsenfest steht und ich mich blind auf dich verlassen kann, ist unbezahlbar. |
+| **Tag 268** | 2027-09-17 | Wenn du was sagst, dann gilt das auch. Darauf kann ich mich blind verlassen – und das ist mir verdammt viel wert. |
 | **Tag 269** | 2027-09-18 | Wenn du herzlich über meine schrägen Sprüche den Kopf schüttelst und lachst, ist das die schönste Bestätigung. |
 | **Tag 270** | 2027-09-19 | Mitten im größten Durcheinander bleibst du erstaunlich cool. Keine Ahnung, wie du das hinkriegst. |
 
@@ -491,10 +491,10 @@
 | **Tag 274** | 2027-09-23 | Egal, ob morgens am Frühstückstisch oder abends auf der Couch – neben dir ist mein Lieblingsplatz. |
 | **Tag 275** | 2027-09-24 | Wenn hier mal wieder alles gleichzeitig brennt, behältst du den Überblick und bringst fix Ordnung rein. Ohne dich wär ich oft aufgeschmissen. |
 | **Tag 276** | 2027-09-25 | Du bleibst freundlich, selbst wenn andere es dir nicht leicht machen. Das schätze ich ehrlich. |
-| **Tag 277** | 2027-09-26 | Zwischen uns braucht es oft gar keine großen Erklärungen – wir sind einfach auf derselben Wellenlänge. |
+| **Tag 277** | 2027-09-26 | Oft wissen wir beide schon, was der andere meint, ohne viel zu erklären. |
 | **Tag 278** | 2027-09-27 | Wenn du albern wirst und über deinen eigenen Spruch losprustest, ist mein Tag sofort gerettet. |
 | **Tag 279** | 2027-09-28 | Wenn es mal hakelig wird, verlierst du nicht gleich die Nerven, sondern bleibst ruhig dran. |
-| **Tag 280** | 2027-09-29 | Du merkst oft schon an einem einzigen Satz von mir, wie es mir wirklich geht – diese Nähe ist unbezahlbar. |
+| **Tag 280** | 2027-09-29 | Du merkst oft schon an einem einzigen Satz von mir, wie es mir wirklich geht. Dafür brauchst du keine lange Erklärung. |
 | **Tag 281** | 2027-09-30 | Ein kurzes Herzchen von dir mitten am Tag reicht, und ich muss sofort schmunzeln. |
 | **Tag 282** | 2027-10-01 | Wenn du helfen kannst, tust du es – ohne großes Gerede und ohne was zurückzuerwarten. |
 | **Tag 283** | 2027-10-02 | Früher hatte ich oft das Gefühl, irgendwas fehlt noch. Seit dir hab ich das nicht mehr. |
@@ -532,7 +532,7 @@
 | **Tag 315** | 2027-11-03 | Wenn ich gerade schlechte Laune schiebe, redest du nicht alles schön, aber kriegst mich trotzdem wieder hoch. |
 | **Tag 316** | 2027-11-04 | Mitten im ganz normalen Wahnsinn wird mir plötzlich klar, wie verdammt gut ich es mit dir getroffen habe, mein Hase. |
 | **Tag 317** | 2027-11-05 | Manchmal sind es die ganz unscheinbaren Augenblicke – ein kurzer Blick quer durchs Zimmer –, in denen ich mich neu in dich verliebe. |
-| **Tag 318** | 2027-11-06 | Dass wir so offen und ehrlich über alles reden können, ist das größte Fundament zwischen uns. |
+| **Tag 318** | 2027-11-06 | Dass wir offen miteinander reden können, ist mir unglaublich wichtig. |
 | **Tag 319** | 2027-11-07 | Du schaffst es hundertmal am Tag, mich einfach so zum Lächeln zu bringen. |
 | **Tag 320** | 2027-11-08 | An kalten Abenden eng eingekuschelt auf dem Sofa liegen – genau da gehöre ich hin. |
 | **Tag 321** | 2027-11-09 | Dich fest im Arm zu halten ist für mich das schönste Gefühl nach einem langen Tag. |
@@ -547,19 +547,19 @@
 | **Tag 330** | 2027-11-18 | Man sieht an tausend Kleinigkeiten, wie viel Mühe du dir gibst, dass wir es zusammen schön haben. |
 | **Tag 331** | 2027-11-19 | Glück ist für mich nichts Großes mehr. Es ist heimkommen, du bist da, alles ist gut. |
 | **Tag 332** | 2027-11-20 | Wegen dir freue ich mich nicht nur auf Urlaube oder Feiertage, sondern auch auf ganz normale Tage zwischendurch. |
-| **Tag 333** | 2027-11-21 | Wie unkompliziert du bist und wie schön du von Natur aus strahlst, haut mich jedes Mal um. |
+| **Tag 333** | 2027-11-21 | Ich mag, dass du so unkompliziert bist und aus vielen Dingen kein großes Theater machst. |
 | **Tag 334** | 2027-11-22 | Weißt du eigentlich, dass „Mein Hase“ für mich kein normaler Spitzname mehr ist, sondern das schönste Wort für Zuhause? |
 | **Tag 335** | 2027-11-23 | Nichts vorhaben, Füße hochlegen und mal gar nichts müssen – mit dir ist das der beste Plan. |
 | **Tag 336** | 2027-11-24 | Dass du mich selbst dann verstehst, wenn ich mal wortkarg bin, zeigt mir, wie nah wir uns sind. |
 | **Tag 337** | 2027-11-25 | Mit jedem neuen Morgen verliebe ich mich noch ein kleines bisschen mehr in dich. |
 | **Tag 338** | 2027-11-26 | Du achtest darauf, dass wir einander nicht aus den Augen verlieren, auch wenn es gerade rundgeht. |
 | **Tag 339** | 2027-11-27 | Deine gute Laune am Wochenende steckt mich jedes Mal an und macht sogar graue Tage leicht. |
-| **Tag 340** | 2027-11-28 | Dich nicht mehr loszulassen, war mit Abstand die schlauste Sache, die ich je gemacht habe. |
+| **Tag 340** | 2027-11-28 | Dich zu heiraten war eine verdammt gute Entscheidung. Würd ich jederzeit wieder machen. |
 | **Tag 341** | 2027-11-29 | Mit dir fühlt sich vieles nicht so schwer an wie allein. Das merke ich besonders an den blöden Tagen. |
 | **Tag 342** | 2027-11-30 | Morgens neben dir aufzuwachen ist der schönste Start in jeden neuen Tag. |
 | **Tag 343** | 2027-12-01 | Schon über elf Monate sind wir mit diesen Botschaften unterwegs, und ich liebe dich kein Stück weniger. Eher mehr. |
-| **Tag 344** | 2027-12-02 | Mitten im stressigsten Alltag genügt ein Anruf von dir, und mein Puls wird wieder ruhig. |
-| **Tag 345** | 2027-12-03 | Dein Lachen hallt in mir nach – den ganzen Tag lang. |
+| **Tag 344** | 2027-12-02 | Wenn du anrufst, freu ich mich jedes Mal. Selbst wenn es nur um irgendeine Kleinigkeit geht. |
+| **Tag 345** | 2027-12-03 | Wenn du richtig loslachst, muss ich meistens direkt mitlachen. Das steckt einfach an. |
 | **Tag 346** | 2027-12-04 | Noch 19 Tage, dann hast du alle 365 gelesen. Und ich denke mir jetzt schon: Eigentlich müsste ich direkt wieder von vorne anfangen, weil mir schon wieder neue Gründe einfallen. |
 | **Tag 347** | 2027-12-05 | Danke, dass du mich nimmst, wie ich bin – auch wenn ich meinen Dickkopf habe. |
 | **Tag 348** | 2027-12-06 | Nikolaus, Winter, kalt draußen – und drinnen gemütlich, weil du da bist. Reicht mir völlig. |
@@ -567,7 +567,7 @@
 | **Tag 350** | 2027-12-08 | Deine kleinen, liebevollen Aufmerksamkeiten im Alltag bedeuten mir unendlich viel. |
 | **Tag 351** | 2027-12-09 | 350 Gründe hast du schon gelesen – und ich bin immer noch für jeden Tag mit dir dankbar. |
 | **Tag 352** | 2027-12-10 | Rückblickend auf die letzten Monate hast du wirklich jeden Tag zu etwas Kostbarem gemacht. |
-| **Tag 353** | 2027-12-11 | Deine Liebe hat dieses Jahr zum schönsten Jahr meines Lebens gemacht. |
+| **Tag 353** | 2027-12-11 | Dieses Jahr mit dir war einfach richtig gut, mein Hase. Nicht wegen irgendwas Großem, sondern wegen uns im Alltag. |
 | **Tag 354** | 2027-12-12 | Wenn ich mir die Welt noch einmal aussuchen dürfte, würde ich sie jedes Mal wieder mit dir teilen. |
 | **Tag 355** | 2027-12-13 | So langsam neigt sich dieses Jahr dem Ende zu – und ich hab jetzt schon Lust auf alles, was wir nächstes Jahr zusammen anstellen. |
 | **Tag 356** | 2027-12-14 | Kurz vor dem Ende dieses Jahres will ich einfach mal Danke sagen – für all die selbstverständlichen Dinge, die du jeden Tag tust, und dafür, dass wir dieses Jahr so echt zusammen erlebt haben. |
@@ -576,8 +576,8 @@
 | **Tag 359** | 2027-12-17 | Jeder einzelne Tag an deiner Seite zeigt mir, wie viel Glück ich mit dir habe. |
 | **Tag 360** | 2027-12-18 | Ohne groß zu übertreiben: Du bist der wichtigste Mensch in meinem Leben. |
 | **Tag 361** | 2027-12-19 | Fast ein ganzes Jahr voller kleiner Liebesbotschaften liegt hinter uns – und meine Liebe zu dir wächst trotzdem jeden Tag weiter. |
-| **Tag 362** | 2027-12-20 | Zusammen mit dir habe ich das feste Vertrauen, dass wir jede Hürde im Leben meistern. |
+| **Tag 362** | 2027-12-20 | Was auch noch kommt: Wir kriegen das zusammen schon hin. |
 | **Tag 363** | 2027-12-21 | Meine Frau, meine beste Freundin, mein Hase. Mehr brauch ich nicht. |
-| **Tag 364** | 2027-12-22 | Ich liebe dich – heute, am 364. Tag, genauso unendlich wie am allerersten. |
+| **Tag 364** | 2027-12-22 | Ich liebe dich heute genauso wie am ersten Tag. Wahrscheinlich sogar noch ein bisschen mehr. |
 | **Tag 365** | 2027-12-23 | 365 Tage, 365 kleine Liebesbotschaften und unendlich viele Gründe, dich zu lieben. Danke, dass es dich gibt, meine wunderbare Nina. Ich würde mich jeden Tag wieder für dich entscheiden – heute, morgen und für immer. ❤️ |
 

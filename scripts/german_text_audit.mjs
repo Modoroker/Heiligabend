@@ -427,7 +427,7 @@ const outputMdPath = path.join(root, 'tools/alle_texte_zum_lesen.md');
 let md = `# Alle Texte der PWA „365 Gründe, warum ich dich liebe ❤️“ zum Gegenlesen
 
 > **Zweck dieser Datei:**
-> Diese Datei enthält lückenlos jeden einzelnen Text, den Nina in der App je sehen oder hören kann – von den Meta-Tags über sämtliche UI-Schaltflächen, Tooltips, Dialoge und Bonus-Briefe bis hin zu allen 365 Tages-Botschaften (aufgeteilt in 4 handliche 90-Tage-Abschnitte zum gemütlichen Probelesen).
+> Diese Datei enthält lückenlos jeden einzelnen Text, den Nina in der App je sehen oder hören kann – von den Meta-Tags über sämtliche UI-Schaltflächen, Tooltips, Dialoge und Bonus-Briefe bis hin zu allen 365 Tages-Botschaften (aufgeteilt in vier übersichtliche Abschnitte zum gemütlichen Probelesen).
 
 ---
 
