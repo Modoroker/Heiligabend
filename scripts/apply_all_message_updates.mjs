@@ -152,11 +152,11 @@ const updates = {
   336: 'Dass du mich selbst dann verstehst, wenn ich mal wortkarg bin, zeigt mir, wie nah wir uns sind.',
   337: 'Mit jedem neuen Morgen verliebe ich mich noch ein kleines bisschen mehr in dich.',
   342: 'Morgens neben dir aufzuwachen ist der schönste Start in jeden neuen Tag.',
-  343: 'Wir sind jetzt schon fast ein Jahr mit diesen Botschaften unterwegs, und ich liebe dich kein Stück weniger. Eher mehr.',
+  343: 'Schon über elf Monate sind wir mit diesen Botschaften unterwegs, und ich liebe dich kein Stück weniger. Eher mehr.',
   345: 'Dein Lachen hallt in mir nach – den ganzen Tag lang.',
   348: 'Nikolaus, Winter, kalt draußen – und drinnen gemütlich, weil du da bist. Reicht mir völlig.',
   356: 'Kurz vor dem Ende dieses Jahres will ich einfach mal Danke sagen – für all die selbstverständlichen Dinge, die du jeden Tag tust, und dafür, dass wir dieses Jahr so echt zusammen erlebt haben.',
-  358: 'Tag 358 – jeden Tag ein Grund, und mir fallen immer noch neue ein. Das sagt eigentlich alles.',
+  358: 'Tag 358 – jeden Tag ein Grund, und mir fallen immer noch neue ein.',
   362: 'Zusammen mit dir habe ich das feste Vertrauen, dass wir jede Hürde im Leben meistern.',
 
   // === 3. Final Female/Native-Speaker Lektorat Polish ===
@@ -242,6 +242,7 @@ const updates = {
   357: 'Fast ein Jahr später weiß ich es noch sicherer als am Anfang: Dich an meiner Seite zu haben, ist durch nichts zu ersetzen.',
 
   // === 6. Final Anti-KI & Authentic Voice Pass (2026-12-23) ===
+  119: 'Man sieht bei uns daheim sofort, dass nicht ich allein das Sagen hatte – und zum Glück ist das so.',
   15: 'Wenn du nah bei mir bist, ist im Kopf einfach Ruhe. Mehr brauch ich oft gar nicht.',
   18: 'An deinem Blick sehe ich meistens schon, ob du gerade Blödsinn im Kopf hast oder wirklich ernst guckst.',
   21: 'Selbst nach einem miesen Tag reicht es, dich kurz zu sehen – und die ganze Anspannung ist weg, mein Hase.',
@@ -250,7 +251,7 @@ const updates = {
   52: 'Vor den nächsten Jahren hab ich echt keine Angst, weil ich weiß, mit wem ich sie erlebe, mein Hase.',
   54: 'In deiner Nähe kann ich endlich mal abschalten, statt schon zehn Sachen im Kopf weiterzuplanen.',
   59: 'Ehrlich gesagt denk ich gar nicht oft genug laut drüber nach, wie gut wir zwei eigentlich zusammen funktionieren.',
-  64: 'Du siehst manche Sachen ganz anders als ich. Am Anfang hat mich das irritiert, heute hilft mir das oft.',
+  64: 'Du siehst manche Sachen ganz anders als ich. Erst hat mich das überrascht, heute hilft mir das oft.',
   70: 'Wenn andere abwinken, weil es unbequem wird, bleibst du dran und hörst trotzdem noch zu.',
   76: 'Liebe ist bei uns kein Film. Es ist halt jeden Tag füreinander da sein. Und genau das passt zu uns.',
   109: 'Du kannst mich immer noch nervös machen wie am Anfang. Und gleichzeitig bin ich bei dir am entspanntesten. Komische Mischung, aber ich mag sie.',

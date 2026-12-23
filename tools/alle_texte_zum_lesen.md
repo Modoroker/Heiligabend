@@ -263,7 +263,7 @@
 | **Tag 61** | 2027-02-22 | Dein Lächeln am Morgen ist der schönste Start in jeden neuen Tag. |
 | **Tag 62** | 2027-02-23 | Ich liebe es, wenn du mich fragst, ob ich schon gegessen habe – das zeigt mir, wie sehr du dich um mich sorgst. |
 | **Tag 63** | 2027-02-24 | Bei dir muss ich nichts leisten und nicht ständig gut drauf sein. Ich darf auch mal müde, albern oder komplett still sein – und fühle mich trotzdem genauso geliebt. |
-| **Tag 64** | 2027-02-25 | Du siehst manche Sachen ganz anders als ich. Am Anfang hat mich das irritiert, heute hilft mir das oft. |
+| **Tag 64** | 2027-02-25 | Du siehst manche Sachen ganz anders als ich. Erst hat mich das überrascht, heute hilft mir das oft. |
 | **Tag 65** | 2027-02-26 | Du bringst mich zum Lachen, selbst wenn ich eigentlich gar nicht lachen will. |
 | **Tag 66** | 2027-02-27 | Selbst wenn es mal ungemütlich wird, kippst du nicht gleich um, sondern bleibst ruhig und ziehst dein Ding durch. Respekt davor, mein Hase. |
 | **Tag 67** | 2027-02-28 | Abends die Tür hinter uns zuzumachen, den ganzen Tag draußen zu lassen und nichts mehr zu müssen – genau das mag ich an uns. |
@@ -323,7 +323,7 @@
 | **Tag 116** | 2027-04-18 | Ein kleiner, liebevoller Blick von dir quer durch den Raum reicht aus, um mein Herz hüpfen zu lassen. |
 | **Tag 117** | 2027-04-19 | In deiner Nähe fühlt sich selbst ein grauer Regentag warm und sonnig an. |
 | **Tag 118** | 2027-04-20 | Wenn mal richtig Mist passiert, müssen wir das nicht allein durchstehen. Zu zweit kriegt man vieles eher geregelt. |
-| **Tag 119** | 2027-04-21 | Mit wie viel Liebe du unser Zuhause einrichtest und gemütlich machst, schätze ich jeden Tag. |
+| **Tag 119** | 2027-04-21 | Man sieht bei uns daheim sofort, dass nicht ich allein das Sagen hatte – und zum Glück ist das so. |
 | **Tag 120** | 2027-04-22 | Klug im Kopf, ehrlich im Ton und dazu noch du – genau mit dir will ich alt werden. |
 | **Tag 121** | 2027-04-23 | Morgens dein verschlafenes „Morgen“, abends dein „Schlaf gut, mein Schatz“ – dazwischen kann der Tag sein, wie er will, Anfang und Ende stimmen einfach. |
 | **Tag 122** | 2027-04-24 | Wenn dir jemand wichtig ist, merkst du dir selbst die kleinsten Sachen und fragst nach. Das nehmen nicht viele so ernst wie du. |
@@ -557,7 +557,7 @@
 | **Tag 340** | 2027-11-28 | Dich nicht mehr loszulassen, war mit Abstand die schlauste Sache, die ich je gemacht habe. |
 | **Tag 341** | 2027-11-29 | Mit dir fühlt sich vieles nicht so schwer an wie allein. Das merke ich besonders an den blöden Tagen. |
 | **Tag 342** | 2027-11-30 | Morgens neben dir aufzuwachen ist der schönste Start in jeden neuen Tag. |
-| **Tag 343** | 2027-12-01 | Wir sind jetzt schon fast ein Jahr mit diesen Botschaften unterwegs, und ich liebe dich kein Stück weniger. Eher mehr. |
+| **Tag 343** | 2027-12-01 | Schon über elf Monate sind wir mit diesen Botschaften unterwegs, und ich liebe dich kein Stück weniger. Eher mehr. |
 | **Tag 344** | 2027-12-02 | Mitten im stressigsten Alltag genügt ein Anruf von dir, und mein Puls wird wieder ruhig. |
 | **Tag 345** | 2027-12-03 | Dein Lachen hallt in mir nach – den ganzen Tag lang. |
 | **Tag 346** | 2027-12-04 | Noch 19 Tage, dann hast du alle 365 gelesen. Und ich denke mir jetzt schon: Eigentlich müsste ich direkt wieder von vorne anfangen, weil mir schon wieder neue Gründe einfallen. |
@@ -572,7 +572,7 @@
 | **Tag 355** | 2027-12-13 | So langsam neigt sich dieses Jahr dem Ende zu – und ich hab jetzt schon Lust auf alles, was wir nächstes Jahr zusammen anstellen. |
 | **Tag 356** | 2027-12-14 | Kurz vor dem Ende dieses Jahres will ich einfach mal Danke sagen – für all die selbstverständlichen Dinge, die du jeden Tag tust, und dafür, dass wir dieses Jahr so echt zusammen erlebt haben. |
 | **Tag 357** | 2027-12-15 | Fast ein Jahr später weiß ich es noch sicherer als am Anfang: Dich an meiner Seite zu haben, ist durch nichts zu ersetzen. |
-| **Tag 358** | 2027-12-16 | Tag 358 – jeden Tag ein Grund, und mir fallen immer noch neue ein. Das sagt eigentlich alles. |
+| **Tag 358** | 2027-12-16 | Tag 358 – jeden Tag ein Grund, und mir fallen immer noch neue ein. |
 | **Tag 359** | 2027-12-17 | Jeder einzelne Tag an deiner Seite zeigt mir, wie viel Glück ich mit dir habe. |
 | **Tag 360** | 2027-12-18 | Ohne groß zu übertreiben: Du bist der wichtigste Mensch in meinem Leben. |
 | **Tag 361** | 2027-12-19 | Fast ein ganzes Jahr voller kleiner Liebesbotschaften liegt hinter uns – und meine Liebe zu dir wächst trotzdem jeden Tag weiter. |
