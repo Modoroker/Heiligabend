@@ -15,14 +15,14 @@ const rootDir = path.resolve(__dirname, '..');
 
 console.log('🧪 Running Comprehensive Unit & UTC Unlock Tests (via dateUtils.js)...');
 
-// Test 1: Day 1 before 18:00 UTC (19:00 German Time) on 24.12.2026 is locked
-const eveBefore19 = new Date(Date.UTC(2026, 11, 24, 16, 0, 0));
-assert.strictEqual(computeDayIndex(eveBefore19), 1, 'Eve before 19:00 is Day 1');
-assert.strictEqual(isDayUnlocked(1, eveBefore19), false, 'Day 1 is locked before 19:00');
+// Test 1: Day 1 before 19:00 UTC (20:00 German Time) on 24.12.2026 is locked
+const eveBefore20 = new Date(Date.UTC(2026, 11, 24, 17, 0, 0));
+assert.strictEqual(computeDayIndex(eveBefore20), 1, 'Eve before 20:00 is Day 1');
+assert.strictEqual(isDayUnlocked(1, eveBefore20), false, 'Day 1 is locked before 20:00');
 
-// Test 2: Day 1 at 18:00:01 UTC (19:00:01 German Time) on 24.12.2026 is unlocked
-const eveAfter19 = new Date(Date.UTC(2026, 11, 24, 18, 0, 1));
-assert.strictEqual(isDayUnlocked(1, eveAfter19), true, 'Day 1 unlocks at 19:00:01');
+// Test 2: Day 1 at 19:00:01 UTC (20:00:01 German Time) on 24.12.2026 is unlocked
+const eveAfter20 = new Date(Date.UTC(2026, 11, 24, 19, 0, 1));
+assert.strictEqual(isDayUnlocked(1, eveAfter20), true, 'Day 1 unlocks at 20:00:01');
 
 // Test 3: Day 2 on 25.12.2026 in Germany (e.g. 00:05 German time / 24.12. 23:05 UTC)
 const day2Midnight = new Date(Date.UTC(2026, 11, 24, 23, 5, 0));
@@ -30,9 +30,9 @@ assert.strictEqual(computeDayIndex(day2Midnight), 2, '25.12.2026 00:05 German ti
 assert.strictEqual(isDayUnlocked(2, day2Midnight), true, 'Day 2 is unlocked at 00:05 German time');
 assert.strictEqual(isDayUnlocked(3, day2Midnight), false, 'Day 3 is still locked on 25.12.2026');
 
-// Test 4: Countdown calculations (2 hours remaining until unlock at 18:00 UTC = 19:00 German time)
-const remaining = getTimeUntilUnlock(1, new Date(Date.UTC(2026, 11, 24, 16, 0, 0)));
-assert.strictEqual(remaining.hours, 2, '2 hours remaining until 19:00 German time');
+// Test 4: Countdown calculations (2 hours remaining until unlock at 19:00 UTC = 20:00 German time)
+const remaining = getTimeUntilUnlock(1, new Date(Date.UTC(2026, 11, 24, 17, 0, 0)));
+assert.strictEqual(remaining.hours, 2, '2 hours remaining until 20:00 German time');
 assert.strictEqual(remaining.minutes, 0);
 assert.strictEqual(remaining.isUnlocked, false);
 

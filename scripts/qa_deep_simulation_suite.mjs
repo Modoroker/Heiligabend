@@ -59,16 +59,16 @@ test('Pre-Launch (20.12.2026): Tag 1 ist gesperrt, Countdown zeigt 4 Tage', () =
   assert.strictEqual(cd.days, 4);
 });
 
-test('Heiligabend 18:59:59 CET (1 Sekunde vor Bescherung): Tag 1 strikt gesperrt', () => {
-  const eveBefore = new Date(Date.UTC(2026, 11, 24, 17, 59, 59));
+test('Heiligabend 19:59:59 CET (1 Sekunde vor Bescherung): Tag 1 strikt gesperrt', () => {
+  const eveBefore = new Date(Date.UTC(2026, 11, 24, 18, 59, 59));
   assert.strictEqual(isDayUnlocked(1, eveBefore), false);
   const cd = getTimeUntilUnlock(1, eveBefore);
   assert.strictEqual(cd.seconds, 1);
   assert.strictEqual(cd.isUnlocked, false);
 });
 
-test('Heiligabend 19:00:00 CET (18:00:00 UTC): Exakte Sekunde der Bescherung entsperrt Tag 1', () => {
-  const eveUnlock = new Date(Date.UTC(2026, 11, 24, 18, 0, 0));
+test('Heiligabend 20:00:00 CET (19:00:00 UTC): Exakte Sekunde der Bescherung entsperrt Tag 1', () => {
+  const eveUnlock = new Date(Date.UTC(2026, 11, 24, 19, 0, 0));
   assert.strictEqual(isDayUnlocked(1, eveUnlock), true);
   const cd = getTimeUntilUnlock(1, eveUnlock);
   assert.strictEqual(cd.isUnlocked, true);

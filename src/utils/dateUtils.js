@@ -58,12 +58,12 @@ export function computeDayIndex(now = new Date()) {
 
 /**
  * Computes the exact unlock Date for dayId in Europe/Berlin.
- * - Day 1: 2026-12-24 at 19:00:00 Europe/Berlin
+ * - Day 1: 2026-12-24 at 20:00:00 Europe/Berlin
  * - Days 2..365: Respective calendar day at 00:00:00 Europe/Berlin
  */
 export function getUnlockDate(dayId) {
   if (dayId <= 1) {
-    return getBerlinTimestamp(2026, 12, 24, 19, 0, 0);
+    return getBerlinTimestamp(2026, 12, 24, 20, 0, 0);
   }
   const anchorTime = Date.UTC(ANCHOR_DATE_BERLIN.year, ANCHOR_DATE_BERLIN.month - 1, ANCHOR_DATE_BERLIN.day);
   const targetDay = new Date(anchorTime + (dayId - 1) * 86400000);
